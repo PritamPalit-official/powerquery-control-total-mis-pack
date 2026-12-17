@@ -1,5 +1,11 @@
 # Control-Total MIS Excel & Power Query Pack
 
+[![Live Streamlit App](https://img.shields.io/badge/Streamlit-Live%20App-FF4B4B?logo=streamlit&logoColor=white)](https://pritampalit-powerquery-control-total-mis-pack.streamlit.app/)
+[![Tableau Public Profile](https://img.shields.io/badge/Tableau%20Public-Profile-E97627?logo=tableau&logoColor=white)](https://public.tableau.com/app/profile/pritam.palit/vizzes)
+
+- **Live Streamlit Audit UI:** https://pritampalit-powerquery-control-total-mis-pack.streamlit.app/
+- **Tableau Packaged Cockpit:** [`tableau/powerquery_control_total_mis_cockpit.twbx`](tableau/powerquery_control_total_mis_cockpit.twbx) ([Tableau Public Profile](https://public.tableau.com/app/profile/pritam.palit/vizzes))
+
 An end-to-end financial & sales MIS closing pack that ingests **three heterogeneous regional reporting formats** (`Layout A` UK CSVs, `Layout B` EU SAP Excel dispatches with header banners, and `Layout C` Rest-of-World `GBP '000` rounded daily summaries), enforces explicit business rules **`R1–R6`**, and runs an **automated external control-total reconciliation gate** before unlocking executive KPIs.
 
 ---

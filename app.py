@@ -138,10 +138,11 @@ def main() -> None:
         aov = (gross_rev / orders_cnt) if orders_cnt > 0 else 0.0
         ret_rate = (returns_val / gross_rev) if gross_rev > 0 else 0.0
 
-        k1, k2, k3, k4, k5, k6 = st.columns(6)
+        k1, k2, k3 = st.columns(3)
         k1.metric("Gross Revenue", f"£{gross_rev:,.2f}")
         k2.metric("Returns", f"£{returns_val:,.2f}")
         k3.metric("Net Revenue", f"£{net_rev:,.2f}")
+        k4, k5, k6 = st.columns(3)
         k4.metric("Orders", f"{orders_cnt:,}")
         k5.metric("Avg Order Value", f"£{aov:,.2f}")
         k6.metric("Return Rate", f"{ret_rate:.1%}")
