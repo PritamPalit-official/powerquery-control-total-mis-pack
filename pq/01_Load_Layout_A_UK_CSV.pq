@@ -1,0 +1,62 @@
+// Power Query (M) - Layout A: Standard UK Transaction CSV Drops (UK_*.csv)
+// Implements Business Rules R1-R5 before grouping to Date x Country grain.
+let
+    pRawFolder = Excel.CurrentWorkbook(){[Name="pRawFolder"]}[Content]{0}[Column1],
+    FolderFiles = Folder.Files(pRawFolder),
+    UKFiles = Table.SelectRows(
+        FolderFiles,
+        each Text.StartsWith([Name], "UK_") and Text.EndsWith(Text.Lower([Name]), ".csv")
+    ),
+    LoadEachFile = Table.AddColumn(UKFiles, "ParsedRows", each
+        let
+            RawCsv = Csv.Document([Content], [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+            Promoted = Table.PromoteHeaders(RawCsv, [PromoteAllScalars=true]),
+            Typed = Table.TransformColumnTypes(Promoted, {
+                {"InvoiceNo", type text},
+                {"StockCode", type text},
+                {"Quantity", Int64.Type},
+                {"InvoiceDate", type datetime},
+                {"UnitPrice", type number},
+                {"Country", type text}
+            }),
+            // R1: 5 digits + optional letters (drops POST, DOT, M, BANK CHARGES)
+            CleanStock = Table.SelectRows(Typed, each
+                let
+                    Code = Text.Trim([StockCode] ?? ""),
+                    Prefix5 = Text.Start(Code, 5),
+                    Suffix = Text.Range(Code, 5)
+                in
+                    Text.Length(Code) >= 5
+                    and Text.Length(Text.Select(Prefix5, {"0".."9"})) = 5
+                    and Text.Length(Text.Select(Suffix, {"A".."Z", "a".."z"})) = Text.Length(Suffix)
+            ),
+            // R2: Keep UnitPrice > 0
+            ValidPrice = Table.SelectRows(CleanStock, each [UnitPrice] > 0),
+            // R3 & R4: Credit notes ('C*') must have Quantity < 0; Sales must have Quantity > 0
+            SignedLines = Table.SelectRows(ValidPrice, each
+                let
+                    IsReturn = Text.StartsWith(Text.Trim([InvoiceNo]), "C")
+                in
+                    (IsReturn and [Quantity] < 0) or ((not IsReturn) and [Quantity] > 0)
+            ),
+            WithMetrics = Table.AddColumn(SignedLines, "Date", each Date.From([InvoiceDate]), type date),
+            WithMonth = Table.AddColumn(WithMetrics, "Month", each Date.ToText([Date], "yyyy-MM"), type text),
+            WithRev = Table.AddColumn(WithMonth, "LineRevenue", each if Text.StartsWith([InvoiceNo], "C") then 0 else [Quantity] * [UnitPrice], type number),
+            WithRet = Table.AddColumn(WithRev, "LineReturns", each if Text.StartsWith([InvoiceNo], "C") then Number.Abs([Quantity]) * [UnitPrice] else 0, type number),
+            WithSaleInv = Table.AddColumn(WithRet, "SaleInvoice", each if Text.StartsWith([InvoiceNo], "C") then null else [InvoiceNo], type text),
+            Grouped = Table.Group(WithSaleInv, {"Date", "Month", "Country"}, {
+                {"Revenue", each List.Sum([LineRevenue]), type number},
+                {"Returns", each List.Sum([LineReturns]), type number},
+                {"Orders", each List.Count(List.Distinct(List.RemoveNulls([SaleInvoice]))), Int64.Type},
+                {"Lines", each Table.RowCount(_), Int64.Type}
+            })
+        in
+            Grouped
+    ),
+    Expanded = Table.ExpandTableColumn(LoadEachFile, "ParsedRows", {"Date", "Month", "Country", "Revenue", "Returns", "Orders", "Lines"}),
+    AddedRegion = Table.AddColumn(Expanded, "Region", each "UK", type text),
+    AddedLayout = Table.AddColumn(AddedRegion, "Layout", each "A", type text),
+    RenamedSource = Table.RenameColumns(AddedLayout, {{"Name", "SourceFile"}}),
+    Selected = Table.SelectColumns(RenamedSource, {"Date", "Month", "Country", "Region", "Layout", "SourceFile", "Revenue", "Returns", "Orders", "Lines"})
+in
+    Selected

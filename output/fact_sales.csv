@@ -1,0 +1,869 @@
+Date,Month,Country,Region,Layout,SourceFile,Revenue,Returns,Orders,Lines
+2010-07-01,2010-07,France,Europe,B,EU_2010-07.xlsx,87.84,0.0,1,2
+2010-07-01,2010-07,Germany,Europe,B,EU_2010-07.xlsx,606.12,0.0,2,8
+2010-07-01,2010-07,Switzerland,Europe,B,EU_2010-07.xlsx,0.0,134.29,0,2
+2010-07-01,2010-07,Australia,Rest of World,C,ROW_2010-07.xlsx,520.0,0.0,1,
+2010-07-01,2010-07,Singapore,Rest of World,C,ROW_2010-07.xlsx,20.0,0.0,1,
+2010-07-01,2010-07,United Kingdom,UK,A,UK_2010-07.csv,593.48,0.0,4,14
+2010-07-02,2010-07,Germany,Europe,B,EU_2010-07.xlsx,821.83,0.0,2,6
+2010-07-02,2010-07,Spain,Europe,B,EU_2010-07.xlsx,121.16,0.0,1,3
+2010-07-02,2010-07,Switzerland,Europe,B,EU_2010-07.xlsx,261.45,0.0,1,4
+2010-07-02,2010-07,Australia,Rest of World,C,ROW_2010-07.xlsx,762.0,0.0,2,
+2010-07-02,2010-07,United Kingdom,UK,A,UK_2010-07.csv,507.8,0.0,3,10
+2010-07-03,2010-07,France,Europe,B,EU_2010-07.xlsx,183.6,0.0,1,2
+2010-07-03,2010-07,Germany,Europe,B,EU_2010-07.xlsx,457.72,0.0,1,5
+2010-07-03,2010-07,Netherlands,Europe,B,EU_2010-07.xlsx,180.05,0.0,1,3
+2010-07-03,2010-07,Spain,Europe,B,EU_2010-07.xlsx,275.79,0.0,1,5
+2010-07-03,2010-07,Australia,Rest of World,C,ROW_2010-07.xlsx,853.0,0.0,2,
+2010-07-03,2010-07,USA,Rest of World,C,ROW_2010-07.xlsx,328.0,0.0,1,
+2010-07-03,2010-07,United Kingdom,UK,A,UK_2010-07.csv,1634.14,0.0,6,23
+2010-07-04,2010-07,EIRE,Europe,B,EU_2010-07.xlsx,0.0,112.77,0,1
+2010-07-04,2010-07,France,Europe,B,EU_2010-07.xlsx,357.52,0.0,1,4
+2010-07-04,2010-07,Germany,Europe,B,EU_2010-07.xlsx,431.83,0.0,2,8
+2010-07-04,2010-07,Australia,Rest of World,C,ROW_2010-07.xlsx,278.0,0.0,1,
+2010-07-04,2010-07,USA,Rest of World,C,ROW_2010-07.xlsx,338.0,0.0,1,
+2010-07-04,2010-07,United Kingdom,UK,A,UK_2010-07.csv,789.34,0.0,5,14
+2010-07-05,2010-07,EIRE,Europe,B,EU_2010-07.xlsx,205.41,0.0,2,6
+2010-07-05,2010-07,France,Europe,B,EU_2010-07.xlsx,486.58,0.0,2,9
+2010-07-05,2010-07,Germany,Europe,B,EU_2010-07.xlsx,0.0,47.84,0,1
+2010-07-05,2010-07,Australia,Rest of World,C,ROW_2010-07.xlsx,718.0,0.0,4,
+2010-07-05,2010-07,USA,Rest of World,C,ROW_2010-07.xlsx,500.0,0.0,2,
+2010-07-05,2010-07,United Kingdom,UK,A,UK_2010-07.csv,1002.16,51.6,3,16
+2010-07-06,2010-07,Netherlands,Europe,B,EU_2010-07.xlsx,111.52,0.0,1,3
+2010-07-06,2010-07,Switzerland,Europe,B,EU_2010-07.xlsx,205.6,0.0,1,5
+2010-07-06,2010-07,Australia,Rest of World,C,ROW_2010-07.xlsx,767.0,0.0,1,
+2010-07-06,2010-07,United Kingdom,UK,A,UK_2010-07.csv,295.48,107.6,1,6
+2010-07-07,2010-07,EIRE,Europe,B,EU_2010-07.xlsx,0.0,438.96,0,2
+2010-07-07,2010-07,France,Europe,B,EU_2010-07.xlsx,37.62,0.0,1,2
+2010-07-07,2010-07,Spain,Europe,B,EU_2010-07.xlsx,169.72,0.0,1,2
+2010-07-07,2010-07,Australia,Rest of World,C,ROW_2010-07.xlsx,518.0,0.0,1,
+2010-07-07,2010-07,United Kingdom,UK,A,UK_2010-07.csv,892.91,0.0,4,14
+2010-07-08,2010-07,Australia,Rest of World,C,ROW_2010-07.xlsx,307.0,0.0,2,
+2010-07-08,2010-07,Singapore,Rest of World,C,ROW_2010-07.xlsx,252.0,0.0,1,
+2010-07-08,2010-07,USA,Rest of World,C,ROW_2010-07.xlsx,217.0,0.0,1,
+2010-07-08,2010-07,United Kingdom,UK,A,UK_2010-07.csv,1580.28,145.87,6,27
+2010-07-09,2010-07,France,Europe,B,EU_2010-07.xlsx,1083.68,0.0,3,11
+2010-07-09,2010-07,Germany,Europe,B,EU_2010-07.xlsx,63.79,0.0,1,2
+2010-07-09,2010-07,Australia,Rest of World,C,ROW_2010-07.xlsx,316.0,0.0,1,
+2010-07-09,2010-07,USA,Rest of World,C,ROW_2010-07.xlsx,204.0,0.0,1,
+2010-07-09,2010-07,United Kingdom,UK,A,UK_2010-07.csv,663.04,0.0,4,11
+2010-07-10,2010-07,EIRE,Europe,B,EU_2010-07.xlsx,765.04,0.0,3,8
+2010-07-10,2010-07,France,Europe,B,EU_2010-07.xlsx,524.58,0.0,2,5
+2010-07-10,2010-07,Spain,Europe,B,EU_2010-07.xlsx,328.41,0.0,1,4
+2010-07-10,2010-07,Singapore,Rest of World,C,ROW_2010-07.xlsx,826.0,0.0,1,
+2010-07-10,2010-07,USA,Rest of World,C,ROW_2010-07.xlsx,314.0,0.0,1,
+2010-07-10,2010-07,United Kingdom,UK,A,UK_2010-07.csv,1539.89,0.0,7,21
+2010-07-11,2010-07,France,Europe,B,EU_2010-07.xlsx,461.63,0.0,1,4
+2010-07-11,2010-07,Switzerland,Europe,B,EU_2010-07.xlsx,72.72,0.0,1,2
+2010-07-11,2010-07,Japan,Rest of World,C,ROW_2010-07.xlsx,0.0,546.0,0,
+2010-07-11,2010-07,USA,Rest of World,C,ROW_2010-07.xlsx,131.0,0.0,1,
+2010-07-11,2010-07,United Kingdom,UK,A,UK_2010-07.csv,1728.58,0.0,6,19
+2010-07-12,2010-07,EIRE,Europe,B,EU_2010-07.xlsx,27.17,0.0,1,4
+2010-07-12,2010-07,Germany,Europe,B,EU_2010-07.xlsx,416.39,0.0,2,9
+2010-07-12,2010-07,Australia,Rest of World,C,ROW_2010-07.xlsx,81.0,0.0,1,
+2010-07-12,2010-07,Japan,Rest of World,C,ROW_2010-07.xlsx,573.0,0.0,1,
+2010-07-12,2010-07,Singapore,Rest of World,C,ROW_2010-07.xlsx,212.0,0.0,1,
+2010-07-12,2010-07,United Kingdom,UK,A,UK_2010-07.csv,941.12,0.0,4,13
+2010-07-13,2010-07,EIRE,Europe,B,EU_2010-07.xlsx,496.6,0.0,2,6
+2010-07-13,2010-07,France,Europe,B,EU_2010-07.xlsx,181.53,0.0,1,4
+2010-07-13,2010-07,Germany,Europe,B,EU_2010-07.xlsx,498.22,0.0,1,5
+2010-07-13,2010-07,Australia,Rest of World,C,ROW_2010-07.xlsx,81.0,0.0,1,
+2010-07-13,2010-07,United Kingdom,UK,A,UK_2010-07.csv,929.49,138.92,6,22
+2010-07-14,2010-07,Germany,Europe,B,EU_2010-07.xlsx,66.22,0.0,1,2
+2010-07-14,2010-07,Australia,Rest of World,C,ROW_2010-07.xlsx,253.0,0.0,2,
+2010-07-14,2010-07,Israel,Rest of World,C,ROW_2010-07.xlsx,162.0,0.0,1,
+2010-07-14,2010-07,USA,Rest of World,C,ROW_2010-07.xlsx,0.0,92.0,0,
+2010-07-14,2010-07,United Kingdom,UK,A,UK_2010-07.csv,1136.39,0.0,3,13
+2010-07-15,2010-07,Belgium,Europe,B,EU_2010-07.xlsx,213.73,0.0,1,3
+2010-07-15,2010-07,Germany,Europe,B,EU_2010-07.xlsx,387.42,0.0,1,5
+2010-07-15,2010-07,Japan,Rest of World,C,ROW_2010-07.xlsx,253.0,101.0,1,
+2010-07-15,2010-07,Singapore,Rest of World,C,ROW_2010-07.xlsx,339.0,0.0,2,
+2010-07-15,2010-07,United Kingdom,UK,A,UK_2010-07.csv,1611.31,0.0,4,15
+2010-07-16,2010-07,Switzerland,Europe,B,EU_2010-07.xlsx,382.77,0.0,1,4
+2010-07-16,2010-07,Israel,Rest of World,C,ROW_2010-07.xlsx,399.0,0.0,1,
+2010-07-16,2010-07,United Kingdom,UK,A,UK_2010-07.csv,1648.18,0.0,5,20
+2010-07-17,2010-07,EIRE,Europe,B,EU_2010-07.xlsx,451.74,0.0,1,2
+2010-07-17,2010-07,Germany,Europe,B,EU_2010-07.xlsx,58.31,0.0,1,3
+2010-07-17,2010-07,Australia,Rest of World,C,ROW_2010-07.xlsx,266.0,0.0,1,
+2010-07-17,2010-07,Japan,Rest of World,C,ROW_2010-07.xlsx,326.0,0.0,1,
+2010-07-17,2010-07,USA,Rest of World,C,ROW_2010-07.xlsx,288.0,0.0,1,
+2010-07-17,2010-07,United Kingdom,UK,A,UK_2010-07.csv,426.2,0.0,1,4
+2010-07-18,2010-07,EIRE,Europe,B,EU_2010-07.xlsx,105.06,0.0,1,2
+2010-07-18,2010-07,Switzerland,Europe,B,EU_2010-07.xlsx,0.0,184.15,0,1
+2010-07-18,2010-07,USA,Rest of World,C,ROW_2010-07.xlsx,735.0,0.0,1,
+2010-07-18,2010-07,United Kingdom,UK,A,UK_2010-07.csv,820.33,0.0,2,4
+2010-07-19,2010-07,EIRE,Europe,B,EU_2010-07.xlsx,532.93,0.0,2,8
+2010-07-19,2010-07,Australia,Rest of World,C,ROW_2010-07.xlsx,0.0,160.0,0,
+2010-07-19,2010-07,Japan,Rest of World,C,ROW_2010-07.xlsx,142.0,0.0,1,
+2010-07-19,2010-07,United Kingdom,UK,A,UK_2010-07.csv,1023.05,0.0,4,15
+2010-07-20,2010-07,EIRE,Europe,B,EU_2010-07.xlsx,49.8,0.0,1,2
+2010-07-20,2010-07,Germany,Europe,B,EU_2010-07.xlsx,202.2,0.0,1,4
+2010-07-20,2010-07,Netherlands,Europe,B,EU_2010-07.xlsx,367.25,0.0,1,3
+2010-07-20,2010-07,Spain,Europe,B,EU_2010-07.xlsx,430.69,0.0,2,5
+2010-07-20,2010-07,Australia,Rest of World,C,ROW_2010-07.xlsx,156.0,0.0,1,
+2010-07-20,2010-07,Israel,Rest of World,C,ROW_2010-07.xlsx,523.0,0.0,1,
+2010-07-20,2010-07,USA,Rest of World,C,ROW_2010-07.xlsx,132.0,0.0,1,
+2010-07-20,2010-07,United Kingdom,UK,A,UK_2010-07.csv,747.78,56.92,2,9
+2010-07-21,2010-07,EIRE,Europe,B,EU_2010-07.xlsx,243.39,0.0,1,5
+2010-07-21,2010-07,Germany,Europe,B,EU_2010-07.xlsx,124.45,0.0,1,2
+2010-07-21,2010-07,Netherlands,Europe,B,EU_2010-07.xlsx,98.13,0.0,1,4
+2010-07-21,2010-07,Spain,Europe,B,EU_2010-07.xlsx,292.33,0.0,1,5
+2010-07-21,2010-07,USA,Rest of World,C,ROW_2010-07.xlsx,883.0,0.0,2,
+2010-07-21,2010-07,United Kingdom,UK,A,UK_2010-07.csv,785.79,0.0,3,12
+2010-07-22,2010-07,France,Europe,B,EU_2010-07.xlsx,0.0,146.98,0,4
+2010-07-22,2010-07,Germany,Europe,B,EU_2010-07.xlsx,452.88,0.0,2,7
+2010-07-22,2010-07,Spain,Europe,B,EU_2010-07.xlsx,141.01,0.0,1,4
+2010-07-22,2010-07,Israel,Rest of World,C,ROW_2010-07.xlsx,196.0,0.0,1,
+2010-07-22,2010-07,Japan,Rest of World,C,ROW_2010-07.xlsx,0.0,45.0,0,
+2010-07-22,2010-07,USA,Rest of World,C,ROW_2010-07.xlsx,0.0,61.0,0,
+2010-07-22,2010-07,United Kingdom,UK,A,UK_2010-07.csv,913.15,104.66,4,16
+2010-07-23,2010-07,Netherlands,Europe,B,EU_2010-07.xlsx,0.0,93.12,0,1
+2010-07-23,2010-07,Switzerland,Europe,B,EU_2010-07.xlsx,624.6,0.0,1,4
+2010-07-23,2010-07,United Kingdom,UK,A,UK_2010-07.csv,394.4,0.0,3,7
+2010-07-24,2010-07,Netherlands,Europe,B,EU_2010-07.xlsx,32.86,0.0,1,2
+2010-07-24,2010-07,USA,Rest of World,C,ROW_2010-07.xlsx,293.0,0.0,1,
+2010-07-24,2010-07,United Kingdom,UK,A,UK_2010-07.csv,2174.84,0.0,6,21
+2010-07-25,2010-07,EIRE,Europe,B,EU_2010-07.xlsx,135.23,0.0,1,5
+2010-07-25,2010-07,France,Europe,B,EU_2010-07.xlsx,97.84,0.0,1,2
+2010-07-25,2010-07,Australia,Rest of World,C,ROW_2010-07.xlsx,332.0,0.0,1,
+2010-07-25,2010-07,Israel,Rest of World,C,ROW_2010-07.xlsx,215.0,0.0,2,
+2010-07-25,2010-07,Singapore,Rest of World,C,ROW_2010-07.xlsx,672.0,0.0,1,
+2010-07-25,2010-07,United Kingdom,UK,A,UK_2010-07.csv,1043.63,110.0,5,16
+2010-07-26,2010-07,EIRE,Europe,B,EU_2010-07.xlsx,294.38,0.0,1,5
+2010-07-26,2010-07,Germany,Europe,B,EU_2010-07.xlsx,96.4,0.0,1,3
+2010-07-26,2010-07,Japan,Rest of World,C,ROW_2010-07.xlsx,259.0,0.0,1,
+2010-07-26,2010-07,USA,Rest of World,C,ROW_2010-07.xlsx,0.0,94.0,0,
+2010-07-26,2010-07,United Kingdom,UK,A,UK_2010-07.csv,508.3,0.0,3,9
+2010-07-27,2010-07,Germany,Europe,B,EU_2010-07.xlsx,111.79,0.0,1,4
+2010-07-27,2010-07,Netherlands,Europe,B,EU_2010-07.xlsx,559.68,0.0,2,9
+2010-07-27,2010-07,Spain,Europe,B,EU_2010-07.xlsx,93.1,0.0,1,2
+2010-07-27,2010-07,Australia,Rest of World,C,ROW_2010-07.xlsx,279.0,0.0,1,
+2010-07-27,2010-07,Japan,Rest of World,C,ROW_2010-07.xlsx,413.0,0.0,1,
+2010-07-27,2010-07,United Kingdom,UK,A,UK_2010-07.csv,1234.04,15.2,6,21
+2010-07-28,2010-07,EIRE,Europe,B,EU_2010-07.xlsx,498.06,0.0,1,4
+2010-07-28,2010-07,Germany,Europe,B,EU_2010-07.xlsx,337.6,0.0,2,7
+2010-07-28,2010-07,Australia,Rest of World,C,ROW_2010-07.xlsx,213.0,0.0,1,
+2010-07-28,2010-07,United Kingdom,UK,A,UK_2010-07.csv,204.9,0.0,1,3
+2010-07-29,2010-07,EIRE,Europe,B,EU_2010-07.xlsx,904.57,0.0,2,8
+2010-07-29,2010-07,Spain,Europe,B,EU_2010-07.xlsx,164.62,0.0,1,2
+2010-07-29,2010-07,United Kingdom,UK,A,UK_2010-07.csv,524.03,0.0,2,7
+2010-07-30,2010-07,Germany,Europe,B,EU_2010-07.xlsx,461.56,0.0,1,5
+2010-07-30,2010-07,Netherlands,Europe,B,EU_2010-07.xlsx,357.47,34.26,1,7
+2010-07-30,2010-07,Spain,Europe,B,EU_2010-07.xlsx,326.06,0.0,1,3
+2010-07-30,2010-07,USA,Rest of World,C,ROW_2010-07.xlsx,845.0,0.0,1,
+2010-07-30,2010-07,United Kingdom,UK,A,UK_2010-07.csv,1349.16,0.0,8,25
+2010-07-31,2010-07,Germany,Europe,B,EU_2010-07.xlsx,524.08,65.71,1,6
+2010-07-31,2010-07,Australia,Rest of World,C,ROW_2010-07.xlsx,618.0,0.0,1,
+2010-07-31,2010-07,Japan,Rest of World,C,ROW_2010-07.xlsx,96.0,0.0,1,
+2010-07-31,2010-07,USA,Rest of World,C,ROW_2010-07.xlsx,268.0,0.0,1,
+2010-07-31,2010-07,United Kingdom,UK,A,UK_2010-07.csv,810.39,0.0,3,11
+2010-08-01,2010-08,EIRE,Europe,B,EU_2010-08.xlsx,35.29,0.0,1,3
+2010-08-01,2010-08,France,Europe,B,EU_2010-08.xlsx,277.22,0.0,1,4
+2010-08-01,2010-08,United Kingdom,UK,A,UK_2010-08.csv,487.36,0.0,2,8
+2010-08-02,2010-08,France,Europe,B,EU_2010-08.xlsx,1106.66,0.0,5,15
+2010-08-02,2010-08,Germany,Europe,B,EU_2010-08.xlsx,369.6,0.0,1,2
+2010-08-02,2010-08,Netherlands,Europe,B,EU_2010-08.xlsx,170.11,0.0,1,5
+2010-08-02,2010-08,Australia,Rest of World,C,ROW_2010-08.xlsx,0.0,152.0,0,
+2010-08-02,2010-08,Japan,Rest of World,C,ROW_2010-08.xlsx,811.0,0.0,1,
+2010-08-02,2010-08,United Kingdom,UK,A,UK_2010-08.csv,2272.28,0.0,7,25
+2010-08-03,2010-08,EIRE,Europe,B,EU_2010-08.xlsx,134.54,0.0,1,5
+2010-08-03,2010-08,France,Europe,B,EU_2010-08.xlsx,208.24,0.0,1,5
+2010-08-03,2010-08,Germany,Europe,B,EU_2010-08.xlsx,378.7,0.0,2,4
+2010-08-03,2010-08,Singapore,Rest of World,C,ROW_2010-08.xlsx,176.0,0.0,1,
+2010-08-03,2010-08,United Kingdom,UK,A,UK_2010-08.csv,1089.13,87.32,5,18
+2010-08-04,2010-08,France,Europe,B,EU_2010-08.xlsx,169.66,0.0,1,3
+2010-08-04,2010-08,Germany,Europe,B,EU_2010-08.xlsx,700.47,0.0,3,10
+2010-08-04,2010-08,Australia,Rest of World,C,ROW_2010-08.xlsx,0.0,54.0,0,
+2010-08-04,2010-08,United Kingdom,UK,A,UK_2010-08.csv,379.7,597.0,3,11
+2010-08-05,2010-08,EIRE,Europe,B,EU_2010-08.xlsx,645.76,0.0,1,4
+2010-08-05,2010-08,France,Europe,B,EU_2010-08.xlsx,154.12,0.0,1,3
+2010-08-05,2010-08,Germany,Europe,B,EU_2010-08.xlsx,189.04,0.0,1,3
+2010-08-05,2010-08,Israel,Rest of World,C,ROW_2010-08.xlsx,0.0,41.0,0,
+2010-08-05,2010-08,Japan,Rest of World,C,ROW_2010-08.xlsx,326.0,0.0,1,
+2010-08-05,2010-08,United Kingdom,UK,A,UK_2010-08.csv,2465.05,0.0,6,21
+2010-08-06,2010-08,EIRE,Europe,B,EU_2010-08.xlsx,192.0,0.0,1,2
+2010-08-06,2010-08,France,Europe,B,EU_2010-08.xlsx,204.9,0.0,1,3
+2010-08-06,2010-08,Switzerland,Europe,B,EU_2010-08.xlsx,318.74,0.0,1,3
+2010-08-06,2010-08,United Kingdom,UK,A,UK_2010-08.csv,1398.76,0.0,4,15
+2010-08-07,2010-08,Belgium,Europe,B,EU_2010-08.xlsx,132.45,0.0,1,5
+2010-08-07,2010-08,Australia,Rest of World,C,ROW_2010-08.xlsx,623.0,0.0,2,
+2010-08-07,2010-08,USA,Rest of World,C,ROW_2010-08.xlsx,172.0,0.0,1,
+2010-08-07,2010-08,United Kingdom,UK,A,UK_2010-08.csv,706.34,0.0,3,11
+2010-08-08,2010-08,Australia,Rest of World,C,ROW_2010-08.xlsx,474.0,0.0,1,
+2010-08-08,2010-08,United Kingdom,UK,A,UK_2010-08.csv,1235.45,0.0,6,21
+2010-08-09,2010-08,France,Europe,B,EU_2010-08.xlsx,144.11,0.0,1,2
+2010-08-09,2010-08,Australia,Rest of World,C,ROW_2010-08.xlsx,614.0,0.0,2,
+2010-08-09,2010-08,Japan,Rest of World,C,ROW_2010-08.xlsx,227.0,0.0,1,
+2010-08-09,2010-08,United Kingdom,UK,A,UK_2010-08.csv,310.33,0.0,1,5
+2010-08-10,2010-08,EIRE,Europe,B,EU_2010-08.xlsx,106.2,0.0,1,2
+2010-08-10,2010-08,France,Europe,B,EU_2010-08.xlsx,333.85,0.0,1,5
+2010-08-10,2010-08,Germany,Europe,B,EU_2010-08.xlsx,377.63,0.0,2,6
+2010-08-10,2010-08,Japan,Rest of World,C,ROW_2010-08.xlsx,214.0,0.0,1,
+2010-08-10,2010-08,Singapore,Rest of World,C,ROW_2010-08.xlsx,228.0,0.0,1,
+2010-08-10,2010-08,United Kingdom,UK,A,UK_2010-08.csv,860.07,7.7,4,16
+2010-08-11,2010-08,France,Europe,B,EU_2010-08.xlsx,188.52,0.0,1,5
+2010-08-11,2010-08,Germany,Europe,B,EU_2010-08.xlsx,341.64,0.0,2,9
+2010-08-11,2010-08,Singapore,Rest of World,C,ROW_2010-08.xlsx,141.0,0.0,1,
+2010-08-11,2010-08,United Kingdom,UK,A,UK_2010-08.csv,1528.66,55.44,5,18
+2010-08-12,2010-08,Australia,Rest of World,C,ROW_2010-08.xlsx,392.0,0.0,2,
+2010-08-12,2010-08,USA,Rest of World,C,ROW_2010-08.xlsx,242.0,0.0,2,
+2010-08-12,2010-08,United Kingdom,UK,A,UK_2010-08.csv,598.88,0.0,3,12
+2010-08-13,2010-08,EIRE,Europe,B,EU_2010-08.xlsx,446.41,0.0,1,4
+2010-08-13,2010-08,Switzerland,Europe,B,EU_2010-08.xlsx,231.44,0.0,1,3
+2010-08-13,2010-08,USA,Rest of World,C,ROW_2010-08.xlsx,220.0,0.0,1,
+2010-08-13,2010-08,United Kingdom,UK,A,UK_2010-08.csv,584.05,0.0,2,6
+2010-08-14,2010-08,Germany,Europe,B,EU_2010-08.xlsx,299.1,0.0,1,5
+2010-08-14,2010-08,Japan,Rest of World,C,ROW_2010-08.xlsx,446.0,0.0,2,
+2010-08-14,2010-08,United Kingdom,UK,A,UK_2010-08.csv,1618.62,0.0,6,22
+2010-08-15,2010-08,France,Europe,B,EU_2010-08.xlsx,34.53,0.0,1,3
+2010-08-15,2010-08,Germany,Europe,B,EU_2010-08.xlsx,264.39,0.0,1,3
+2010-08-15,2010-08,Netherlands,Europe,B,EU_2010-08.xlsx,837.66,0.0,1,4
+2010-08-15,2010-08,Japan,Rest of World,C,ROW_2010-08.xlsx,180.0,0.0,1,
+2010-08-15,2010-08,USA,Rest of World,C,ROW_2010-08.xlsx,314.0,0.0,1,
+2010-08-15,2010-08,United Kingdom,UK,A,UK_2010-08.csv,1520.11,0.0,7,28
+2010-08-16,2010-08,France,Europe,B,EU_2010-08.xlsx,200.22,0.0,1,4
+2010-08-16,2010-08,Switzerland,Europe,B,EU_2010-08.xlsx,376.86,0.0,1,3
+2010-08-16,2010-08,Japan,Rest of World,C,ROW_2010-08.xlsx,154.0,0.0,1,
+2010-08-16,2010-08,USA,Rest of World,C,ROW_2010-08.xlsx,899.0,0.0,2,
+2010-08-16,2010-08,United Kingdom,UK,A,UK_2010-08.csv,467.0,0.0,3,9
+2010-08-17,2010-08,Belgium,Europe,B,EU_2010-08.xlsx,48.92,0.0,1,2
+2010-08-17,2010-08,EIRE,Europe,B,EU_2010-08.xlsx,514.67,0.0,2,6
+2010-08-17,2010-08,Spain,Europe,B,EU_2010-08.xlsx,86.16,0.0,1,2
+2010-08-17,2010-08,USA,Rest of World,C,ROW_2010-08.xlsx,129.0,83.0,1,
+2010-08-17,2010-08,United Kingdom,UK,A,UK_2010-08.csv,2052.89,0.0,7,22
+2010-08-18,2010-08,Australia,Rest of World,C,ROW_2010-08.xlsx,577.0,0.0,2,
+2010-08-18,2010-08,Japan,Rest of World,C,ROW_2010-08.xlsx,335.0,0.0,1,
+2010-08-18,2010-08,USA,Rest of World,C,ROW_2010-08.xlsx,95.0,0.0,1,
+2010-08-18,2010-08,United Kingdom,UK,A,UK_2010-08.csv,848.29,378.51,4,15
+2010-08-19,2010-08,EIRE,Europe,B,EU_2010-08.xlsx,188.95,88.46,1,5
+2010-08-19,2010-08,France,Europe,B,EU_2010-08.xlsx,266.91,0.0,1,5
+2010-08-19,2010-08,Germany,Europe,B,EU_2010-08.xlsx,271.7,0.0,1,5
+2010-08-19,2010-08,Switzerland,Europe,B,EU_2010-08.xlsx,285.18,0.0,1,5
+2010-08-19,2010-08,Australia,Rest of World,C,ROW_2010-08.xlsx,353.0,0.0,1,
+2010-08-19,2010-08,United Kingdom,UK,A,UK_2010-08.csv,1396.59,56.73,6,27
+2010-08-20,2010-08,France,Europe,B,EU_2010-08.xlsx,473.97,0.0,3,10
+2010-08-20,2010-08,Netherlands,Europe,B,EU_2010-08.xlsx,494.44,0.0,1,5
+2010-08-20,2010-08,Spain,Europe,B,EU_2010-08.xlsx,134.14,0.0,1,2
+2010-08-20,2010-08,Israel,Rest of World,C,ROW_2010-08.xlsx,531.0,0.0,2,
+2010-08-20,2010-08,Japan,Rest of World,C,ROW_2010-08.xlsx,310.0,0.0,1,
+2010-08-20,2010-08,United Kingdom,UK,A,UK_2010-08.csv,791.12,32.97,5,17
+2010-08-21,2010-08,EIRE,Europe,B,EU_2010-08.xlsx,290.62,0.0,1,2
+2010-08-21,2010-08,France,Europe,B,EU_2010-08.xlsx,380.23,0.0,2,7
+2010-08-21,2010-08,Germany,Europe,B,EU_2010-08.xlsx,446.64,0.0,1,4
+2010-08-21,2010-08,Australia,Rest of World,C,ROW_2010-08.xlsx,97.0,0.0,1,
+2010-08-21,2010-08,Japan,Rest of World,C,ROW_2010-08.xlsx,275.0,0.0,1,
+2010-08-21,2010-08,United Kingdom,UK,A,UK_2010-08.csv,78.13,0.0,2,5
+2010-08-22,2010-08,EIRE,Europe,B,EU_2010-08.xlsx,653.48,0.0,1,5
+2010-08-22,2010-08,Germany,Europe,B,EU_2010-08.xlsx,288.74,0.0,2,5
+2010-08-22,2010-08,Spain,Europe,B,EU_2010-08.xlsx,293.55,0.0,1,4
+2010-08-22,2010-08,Australia,Rest of World,C,ROW_2010-08.xlsx,116.0,0.0,1,
+2010-08-22,2010-08,Japan,Rest of World,C,ROW_2010-08.xlsx,72.0,0.0,1,
+2010-08-22,2010-08,United Kingdom,UK,A,UK_2010-08.csv,207.67,0.0,2,5
+2010-08-23,2010-08,EIRE,Europe,B,EU_2010-08.xlsx,73.4,0.0,1,2
+2010-08-23,2010-08,France,Europe,B,EU_2010-08.xlsx,162.33,0.0,1,2
+2010-08-23,2010-08,Germany,Europe,B,EU_2010-08.xlsx,307.13,0.0,2,10
+2010-08-23,2010-08,Spain,Europe,B,EU_2010-08.xlsx,180.81,0.0,1,4
+2010-08-23,2010-08,Australia,Rest of World,C,ROW_2010-08.xlsx,518.0,0.0,1,
+2010-08-23,2010-08,Japan,Rest of World,C,ROW_2010-08.xlsx,117.0,0.0,1,
+2010-08-23,2010-08,United Kingdom,UK,A,UK_2010-08.csv,1025.77,0.0,5,17
+2010-08-24,2010-08,EIRE,Europe,B,EU_2010-08.xlsx,86.24,0.0,1,2
+2010-08-24,2010-08,USA,Rest of World,C,ROW_2010-08.xlsx,435.0,0.0,1,
+2010-08-24,2010-08,United Kingdom,UK,A,UK_2010-08.csv,1861.86,11.44,4,16
+2010-08-25,2010-08,Netherlands,Europe,B,EU_2010-08.xlsx,225.36,0.0,1,5
+2010-08-25,2010-08,Australia,Rest of World,C,ROW_2010-08.xlsx,0.0,194.0,0,
+2010-08-25,2010-08,Japan,Rest of World,C,ROW_2010-08.xlsx,192.0,0.0,1,
+2010-08-25,2010-08,USA,Rest of World,C,ROW_2010-08.xlsx,0.0,213.0,0,
+2010-08-26,2010-08,EIRE,Europe,B,EU_2010-08.xlsx,117.04,0.0,1,2
+2010-08-26,2010-08,Germany,Europe,B,EU_2010-08.xlsx,0.0,77.28,0,1
+2010-08-26,2010-08,Switzerland,Europe,B,EU_2010-08.xlsx,361.68,0.0,1,4
+2010-08-26,2010-08,Australia,Rest of World,C,ROW_2010-08.xlsx,207.0,0.0,1,
+2010-08-26,2010-08,Japan,Rest of World,C,ROW_2010-08.xlsx,377.0,0.0,1,
+2010-08-26,2010-08,United Kingdom,UK,A,UK_2010-08.csv,732.79,0.0,4,16
+2010-08-27,2010-08,France,Europe,B,EU_2010-08.xlsx,0.0,58.9,0,1
+2010-08-27,2010-08,Australia,Rest of World,C,ROW_2010-08.xlsx,509.0,0.0,2,
+2010-08-27,2010-08,United Kingdom,UK,A,UK_2010-08.csv,2535.53,0.0,6,24
+2010-08-28,2010-08,France,Europe,B,EU_2010-08.xlsx,122.84,0.0,1,3
+2010-08-28,2010-08,Germany,Europe,B,EU_2010-08.xlsx,271.09,263.81,2,9
+2010-08-28,2010-08,USA,Rest of World,C,ROW_2010-08.xlsx,285.0,0.0,1,
+2010-08-28,2010-08,United Kingdom,UK,A,UK_2010-08.csv,1508.01,88.35,6,19
+2010-08-29,2010-08,EIRE,Europe,B,EU_2010-08.xlsx,157.51,0.0,2,4
+2010-08-29,2010-08,Switzerland,Europe,B,EU_2010-08.xlsx,169.89,0.0,1,4
+2010-08-29,2010-08,Australia,Rest of World,C,ROW_2010-08.xlsx,0.0,107.0,0,
+2010-08-29,2010-08,Singapore,Rest of World,C,ROW_2010-08.xlsx,249.0,0.0,1,
+2010-08-29,2010-08,United Kingdom,UK,A,UK_2010-08.csv,805.07,0.0,3,10
+2010-08-30,2010-08,Germany,Europe,B,EU_2010-08.xlsx,265.24,0.0,2,5
+2010-08-30,2010-08,Netherlands,Europe,B,EU_2010-08.xlsx,502.55,0.0,1,4
+2010-08-30,2010-08,Australia,Rest of World,C,ROW_2010-08.xlsx,345.0,0.0,1,
+2010-08-30,2010-08,Singapore,Rest of World,C,ROW_2010-08.xlsx,0.0,143.0,0,
+2010-08-30,2010-08,United Kingdom,UK,A,UK_2010-08.csv,1047.17,0.0,5,20
+2010-08-31,2010-08,France,Europe,B,EU_2010-08.xlsx,83.8,0.0,1,3
+2010-08-31,2010-08,Germany,Europe,B,EU_2010-08.xlsx,0.0,30.97,0,1
+2010-08-31,2010-08,Australia,Rest of World,C,ROW_2010-08.xlsx,77.0,0.0,1,
+2010-08-31,2010-08,United Kingdom,UK,A,UK_2010-08.csv,526.49,79.56,2,10
+2010-09-01,2010-09,EIRE,Europe,B,EU_2010-09.xlsx,958.57,0.0,2,8
+2010-09-01,2010-09,Netherlands,Europe,B,EU_2010-09.xlsx,258.11,0.0,1,5
+2010-09-01,2010-09,United Kingdom,UK,A,UK_2010-09.csv,750.02,0.0,2,5
+2010-09-02,2010-09,Belgium,Europe,B,EU_2010-09.xlsx,80.4,0.0,1,2
+2010-09-02,2010-09,EIRE,Europe,B,EU_2010-09.xlsx,335.51,0.0,2,7
+2010-09-02,2010-09,Germany,Europe,B,EU_2010-09.xlsx,136.63,0.0,1,3
+2010-09-02,2010-09,Netherlands,Europe,B,EU_2010-09.xlsx,90.44,0.0,1,2
+2010-09-02,2010-09,Singapore,Rest of World,C,ROW_2010-09.xlsx,259.0,0.0,1,
+2010-09-02,2010-09,United Kingdom,UK,A,UK_2010-09.csv,2815.93,0.0,7,28
+2010-09-03,2010-09,France,Europe,B,EU_2010-09.xlsx,190.13,0.0,1,3
+2010-09-03,2010-09,Germany,Europe,B,EU_2010-09.xlsx,796.91,0.0,3,11
+2010-09-03,2010-09,Switzerland,Europe,B,EU_2010-09.xlsx,213.5,0.0,1,5
+2010-09-03,2010-09,United Kingdom,UK,A,UK_2010-09.csv,1430.51,0.0,5,17
+2010-09-04,2010-09,France,Europe,B,EU_2010-09.xlsx,437.66,0.0,2,9
+2010-09-04,2010-09,Germany,Europe,B,EU_2010-09.xlsx,393.71,0.0,1,5
+2010-09-04,2010-09,USA,Rest of World,C,ROW_2010-09.xlsx,364.0,0.0,1,
+2010-09-04,2010-09,United Kingdom,UK,A,UK_2010-09.csv,413.54,0.0,3,11
+2010-09-05,2010-09,EIRE,Europe,B,EU_2010-09.xlsx,146.82,0.0,1,3
+2010-09-05,2010-09,Netherlands,Europe,B,EU_2010-09.xlsx,79.93,0.0,1,3
+2010-09-05,2010-09,Spain,Europe,B,EU_2010-09.xlsx,127.36,0.0,1,3
+2010-09-05,2010-09,Australia,Rest of World,C,ROW_2010-09.xlsx,141.0,0.0,1,
+2010-09-05,2010-09,Israel,Rest of World,C,ROW_2010-09.xlsx,246.0,0.0,1,
+2010-09-05,2010-09,USA,Rest of World,C,ROW_2010-09.xlsx,148.0,0.0,1,
+2010-09-05,2010-09,United Kingdom,UK,A,UK_2010-09.csv,2221.46,0.0,7,21
+2010-09-06,2010-09,EIRE,Europe,B,EU_2010-09.xlsx,84.78,0.0,1,2
+2010-09-06,2010-09,Netherlands,Europe,B,EU_2010-09.xlsx,409.96,0.0,2,8
+2010-09-06,2010-09,Spain,Europe,B,EU_2010-09.xlsx,291.85,0.0,2,6
+2010-09-06,2010-09,Israel,Rest of World,C,ROW_2010-09.xlsx,242.0,0.0,1,
+2010-09-06,2010-09,Singapore,Rest of World,C,ROW_2010-09.xlsx,154.0,0.0,1,
+2010-09-06,2010-09,United Kingdom,UK,A,UK_2010-09.csv,1041.51,0.0,3,11
+2010-09-07,2010-09,Germany,Europe,B,EU_2010-09.xlsx,123.49,0.0,1,5
+2010-09-07,2010-09,Spain,Europe,B,EU_2010-09.xlsx,427.19,0.0,1,5
+2010-09-07,2010-09,Australia,Rest of World,C,ROW_2010-09.xlsx,161.0,0.0,1,
+2010-09-07,2010-09,United Kingdom,UK,A,UK_2010-09.csv,666.26,49.6,2,11
+2010-09-08,2010-09,Belgium,Europe,B,EU_2010-09.xlsx,266.18,0.0,1,4
+2010-09-08,2010-09,USA,Rest of World,C,ROW_2010-09.xlsx,155.0,0.0,1,
+2010-09-08,2010-09,United Kingdom,UK,A,UK_2010-09.csv,1477.69,0.0,4,13
+2010-09-09,2010-09,Germany,Europe,B,EU_2010-09.xlsx,29.9,131.49,1,4
+2010-09-09,2010-09,Australia,Rest of World,C,ROW_2010-09.xlsx,274.0,0.0,1,
+2010-09-09,2010-09,Israel,Rest of World,C,ROW_2010-09.xlsx,103.0,0.0,1,
+2010-09-09,2010-09,United Kingdom,UK,A,UK_2010-09.csv,1335.36,236.02,7,29
+2010-09-10,2010-09,EIRE,Europe,B,EU_2010-09.xlsx,279.75,0.0,2,9
+2010-09-10,2010-09,France,Europe,B,EU_2010-09.xlsx,45.79,0.0,1,2
+2010-09-10,2010-09,Netherlands,Europe,B,EU_2010-09.xlsx,314.28,0.0,1,3
+2010-09-10,2010-09,Australia,Rest of World,C,ROW_2010-09.xlsx,225.0,108.0,1,
+2010-09-10,2010-09,Japan,Rest of World,C,ROW_2010-09.xlsx,573.0,0.0,1,
+2010-09-10,2010-09,United Kingdom,UK,A,UK_2010-09.csv,893.7,57.96,4,13
+2010-09-11,2010-09,EIRE,Europe,B,EU_2010-09.xlsx,530.8,0.0,1,4
+2010-09-11,2010-09,Switzerland,Europe,B,EU_2010-09.xlsx,39.4,0.0,1,2
+2010-09-11,2010-09,Israel,Rest of World,C,ROW_2010-09.xlsx,180.0,0.0,1,
+2010-09-11,2010-09,Japan,Rest of World,C,ROW_2010-09.xlsx,575.0,0.0,2,
+2010-09-11,2010-09,United Kingdom,UK,A,UK_2010-09.csv,933.04,0.0,4,16
+2010-09-12,2010-09,Switzerland,Europe,B,EU_2010-09.xlsx,224.72,0.0,1,4
+2010-09-12,2010-09,Singapore,Rest of World,C,ROW_2010-09.xlsx,240.0,0.0,1,
+2010-09-12,2010-09,United Kingdom,UK,A,UK_2010-09.csv,1824.22,62.06,8,32
+2010-09-13,2010-09,EIRE,Europe,B,EU_2010-09.xlsx,247.72,0.0,1,3
+2010-09-13,2010-09,Netherlands,Europe,B,EU_2010-09.xlsx,331.03,0.0,1,5
+2010-09-13,2010-09,Australia,Rest of World,C,ROW_2010-09.xlsx,520.0,0.0,1,
+2010-09-13,2010-09,Japan,Rest of World,C,ROW_2010-09.xlsx,669.0,0.0,1,
+2010-09-13,2010-09,Singapore,Rest of World,C,ROW_2010-09.xlsx,211.0,0.0,1,
+2010-09-13,2010-09,USA,Rest of World,C,ROW_2010-09.xlsx,496.0,0.0,2,
+2010-09-13,2010-09,United Kingdom,UK,A,UK_2010-09.csv,603.82,253.67,4,12
+2010-09-14,2010-09,France,Europe,B,EU_2010-09.xlsx,0.0,223.74,0,2
+2010-09-14,2010-09,United Kingdom,UK,A,UK_2010-09.csv,356.32,0.0,2,9
+2010-09-15,2010-09,EIRE,Europe,B,EU_2010-09.xlsx,306.24,0.0,2,7
+2010-09-15,2010-09,Australia,Rest of World,C,ROW_2010-09.xlsx,312.0,0.0,1,
+2010-09-15,2010-09,Singapore,Rest of World,C,ROW_2010-09.xlsx,58.0,0.0,1,
+2010-09-15,2010-09,United Kingdom,UK,A,UK_2010-09.csv,298.95,16.49,1,6
+2010-09-16,2010-09,Germany,Europe,B,EU_2010-09.xlsx,145.55,0.0,1,3
+2010-09-16,2010-09,Netherlands,Europe,B,EU_2010-09.xlsx,93.24,0.0,1,3
+2010-09-16,2010-09,Switzerland,Europe,B,EU_2010-09.xlsx,124.14,0.0,1,2
+2010-09-16,2010-09,Australia,Rest of World,C,ROW_2010-09.xlsx,156.0,0.0,1,
+2010-09-16,2010-09,Israel,Rest of World,C,ROW_2010-09.xlsx,307.0,0.0,1,
+2010-09-16,2010-09,Singapore,Rest of World,C,ROW_2010-09.xlsx,76.0,0.0,1,
+2010-09-16,2010-09,USA,Rest of World,C,ROW_2010-09.xlsx,95.0,0.0,1,
+2010-09-16,2010-09,United Kingdom,UK,A,UK_2010-09.csv,1075.56,0.0,5,16
+2010-09-17,2010-09,EIRE,Europe,B,EU_2010-09.xlsx,640.69,58.96,1,7
+2010-09-17,2010-09,Australia,Rest of World,C,ROW_2010-09.xlsx,663.0,0.0,1,
+2010-09-17,2010-09,Japan,Rest of World,C,ROW_2010-09.xlsx,207.0,0.0,1,
+2010-09-17,2010-09,USA,Rest of World,C,ROW_2010-09.xlsx,300.0,0.0,1,
+2010-09-17,2010-09,United Kingdom,UK,A,UK_2010-09.csv,1231.18,0.0,4,13
+2010-09-18,2010-09,France,Europe,B,EU_2010-09.xlsx,422.96,0.0,1,2
+2010-09-18,2010-09,Germany,Europe,B,EU_2010-09.xlsx,231.3,0.0,1,5
+2010-09-18,2010-09,Switzerland,Europe,B,EU_2010-09.xlsx,22.8,0.0,1,2
+2010-09-18,2010-09,United Kingdom,UK,A,UK_2010-09.csv,516.43,33.94,3,12
+2010-09-19,2010-09,Netherlands,Europe,B,EU_2010-09.xlsx,263.93,0.0,2,8
+2010-09-19,2010-09,Australia,Rest of World,C,ROW_2010-09.xlsx,248.0,0.0,1,
+2010-09-19,2010-09,Israel,Rest of World,C,ROW_2010-09.xlsx,304.0,0.0,2,
+2010-09-19,2010-09,Japan,Rest of World,C,ROW_2010-09.xlsx,303.0,0.0,1,
+2010-09-19,2010-09,United Kingdom,UK,A,UK_2010-09.csv,1942.94,0.0,6,20
+2010-09-20,2010-09,Singapore,Rest of World,C,ROW_2010-09.xlsx,353.0,0.0,1,
+2010-09-20,2010-09,United Kingdom,UK,A,UK_2010-09.csv,1154.99,0.0,4,15
+2010-09-21,2010-09,Germany,Europe,B,EU_2010-09.xlsx,194.45,0.0,1,2
+2010-09-21,2010-09,Netherlands,Europe,B,EU_2010-09.xlsx,620.5,0.0,3,10
+2010-09-21,2010-09,Australia,Rest of World,C,ROW_2010-09.xlsx,638.0,110.0,1,
+2010-09-21,2010-09,USA,Rest of World,C,ROW_2010-09.xlsx,130.0,0.0,1,
+2010-09-21,2010-09,United Kingdom,UK,A,UK_2010-09.csv,489.18,0.0,2,7
+2010-09-22,2010-09,France,Europe,B,EU_2010-09.xlsx,215.38,0.0,1,5
+2010-09-22,2010-09,Germany,Europe,B,EU_2010-09.xlsx,282.5,0.0,1,3
+2010-09-22,2010-09,Netherlands,Europe,B,EU_2010-09.xlsx,89.53,0.0,1,2
+2010-09-22,2010-09,Australia,Rest of World,C,ROW_2010-09.xlsx,316.0,0.0,1,
+2010-09-22,2010-09,Singapore,Rest of World,C,ROW_2010-09.xlsx,296.0,0.0,1,
+2010-09-22,2010-09,United Kingdom,UK,A,UK_2010-09.csv,2073.6,0.0,8,29
+2010-09-23,2010-09,EIRE,Europe,B,EU_2010-09.xlsx,40.51,79.12,1,3
+2010-09-23,2010-09,France,Europe,B,EU_2010-09.xlsx,588.24,0.0,1,5
+2010-09-23,2010-09,Australia,Rest of World,C,ROW_2010-09.xlsx,669.0,0.0,2,
+2010-09-23,2010-09,Singapore,Rest of World,C,ROW_2010-09.xlsx,502.0,0.0,1,
+2010-09-23,2010-09,United Kingdom,UK,A,UK_2010-09.csv,1224.52,0.0,5,19
+2010-09-24,2010-09,EIRE,Europe,B,EU_2010-09.xlsx,0.0,17.36,0,1
+2010-09-24,2010-09,France,Europe,B,EU_2010-09.xlsx,441.58,0.0,2,8
+2010-09-24,2010-09,Netherlands,Europe,B,EU_2010-09.xlsx,332.99,0.0,1,4
+2010-09-24,2010-09,Switzerland,Europe,B,EU_2010-09.xlsx,0.0,45.78,0,2
+2010-09-24,2010-09,Australia,Rest of World,C,ROW_2010-09.xlsx,40.0,60.0,1,
+2010-09-24,2010-09,Japan,Rest of World,C,ROW_2010-09.xlsx,0.0,20.0,0,
+2010-09-24,2010-09,United Kingdom,UK,A,UK_2010-09.csv,1013.12,0.0,5,14
+2010-09-25,2010-09,EIRE,Europe,B,EU_2010-09.xlsx,163.18,0.0,1,5
+2010-09-25,2010-09,France,Europe,B,EU_2010-09.xlsx,124.24,0.0,1,3
+2010-09-25,2010-09,Germany,Europe,B,EU_2010-09.xlsx,867.16,0.0,2,10
+2010-09-25,2010-09,Netherlands,Europe,B,EU_2010-09.xlsx,0.0,51.48,0,1
+2010-09-25,2010-09,Australia,Rest of World,C,ROW_2010-09.xlsx,561.0,0.0,2,
+2010-09-25,2010-09,United Kingdom,UK,A,UK_2010-09.csv,377.67,291.25,2,9
+2010-09-26,2010-09,Germany,Europe,B,EU_2010-09.xlsx,111.47,0.0,1,2
+2010-09-26,2010-09,United Kingdom,UK,A,UK_2010-09.csv,662.62,46.5,3,14
+2010-09-27,2010-09,EIRE,Europe,B,EU_2010-09.xlsx,260.27,0.0,1,5
+2010-09-27,2010-09,Germany,Europe,B,EU_2010-09.xlsx,74.76,0.0,1,2
+2010-09-27,2010-09,Singapore,Rest of World,C,ROW_2010-09.xlsx,232.0,0.0,1,
+2010-09-27,2010-09,United Kingdom,UK,A,UK_2010-09.csv,1731.9,0.0,6,19
+2010-09-28,2010-09,France,Europe,B,EU_2010-09.xlsx,218.82,0.0,1,2
+2010-09-28,2010-09,Switzerland,Europe,B,EU_2010-09.xlsx,172.99,0.0,1,3
+2010-09-28,2010-09,United Kingdom,UK,A,UK_2010-09.csv,1360.98,35.4,6,24
+2010-09-29,2010-09,Germany,Europe,B,EU_2010-09.xlsx,139.1,0.0,1,2
+2010-09-29,2010-09,Spain,Europe,B,EU_2010-09.xlsx,504.21,0.0,1,4
+2010-09-29,2010-09,United Kingdom,UK,A,UK_2010-09.csv,1287.96,201.71,5,17
+2010-09-30,2010-09,Australia,Rest of World,C,ROW_2010-09.xlsx,151.0,0.0,1,
+2010-09-30,2010-09,Singapore,Rest of World,C,ROW_2010-09.xlsx,74.0,0.0,1,
+2010-09-30,2010-09,USA,Rest of World,C,ROW_2010-09.xlsx,702.0,0.0,1,
+2010-09-30,2010-09,United Kingdom,UK,A,UK_2010-09.csv,541.69,65.93,1,6
+2010-10-01,2010-10,EIRE,Europe,B,EU_2010-10.xlsx,227.64,0.0,1,2
+2010-10-01,2010-10,United Kingdom,UK,A,UK_2010-10.csv,1003.83,0.0,4,15
+2010-10-02,2010-10,EIRE,Europe,B,EU_2010-10.xlsx,237.04,0.0,1,3
+2010-10-02,2010-10,France,Europe,B,EU_2010-10.xlsx,64.88,0.0,1,2
+2010-10-02,2010-10,Australia,Rest of World,C,ROW_2010-10.xlsx,515.0,0.0,1,
+2010-10-02,2010-10,United Kingdom,UK,A,UK_2010-10.csv,790.82,0.0,3,13
+2010-10-03,2010-10,Germany,Europe,B,EU_2010-10.xlsx,310.11,0.0,1,5
+2010-10-03,2010-10,Spain,Europe,B,EU_2010-10.xlsx,162.76,0.0,1,2
+2010-10-03,2010-10,Singapore,Rest of World,C,ROW_2010-10.xlsx,387.0,0.0,1,
+2010-10-03,2010-10,United Kingdom,UK,A,UK_2010-10.csv,1154.54,32.24,4,15
+2010-10-04,2010-10,France,Europe,B,EU_2010-10.xlsx,216.13,0.0,1,2
+2010-10-04,2010-10,USA,Rest of World,C,ROW_2010-10.xlsx,306.0,0.0,2,
+2010-10-04,2010-10,United Kingdom,UK,A,UK_2010-10.csv,409.97,0.0,2,5
+2010-10-05,2010-10,France,Europe,B,EU_2010-10.xlsx,319.52,0.0,2,7
+2010-10-05,2010-10,Germany,Europe,B,EU_2010-10.xlsx,609.1,0.0,1,4
+2010-10-05,2010-10,Netherlands,Europe,B,EU_2010-10.xlsx,316.06,0.0,1,5
+2010-10-05,2010-10,Japan,Rest of World,C,ROW_2010-10.xlsx,295.0,0.0,1,
+2010-10-05,2010-10,USA,Rest of World,C,ROW_2010-10.xlsx,240.0,52.0,1,
+2010-10-05,2010-10,United Kingdom,UK,A,UK_2010-10.csv,989.16,0.0,6,19
+2010-10-06,2010-10,EIRE,Europe,B,EU_2010-10.xlsx,42.76,0.0,1,2
+2010-10-06,2010-10,Switzerland,Europe,B,EU_2010-10.xlsx,94.08,0.0,1,2
+2010-10-06,2010-10,Australia,Rest of World,C,ROW_2010-10.xlsx,1221.0,0.0,2,
+2010-10-06,2010-10,United Kingdom,UK,A,UK_2010-10.csv,2717.05,63.12,7,28
+2010-10-07,2010-10,EIRE,Europe,B,EU_2010-10.xlsx,149.0,0.0,1,4
+2010-10-07,2010-10,France,Europe,B,EU_2010-10.xlsx,1661.71,0.0,2,8
+2010-10-07,2010-10,Singapore,Rest of World,C,ROW_2010-10.xlsx,129.0,0.0,1,
+2010-10-07,2010-10,USA,Rest of World,C,ROW_2010-10.xlsx,257.0,0.0,1,
+2010-10-07,2010-10,United Kingdom,UK,A,UK_2010-10.csv,670.64,63.0,4,12
+2010-10-08,2010-10,France,Europe,B,EU_2010-10.xlsx,573.3,0.0,3,8
+2010-10-08,2010-10,Germany,Europe,B,EU_2010-10.xlsx,512.38,0.0,2,7
+2010-10-08,2010-10,Australia,Rest of World,C,ROW_2010-10.xlsx,606.0,0.0,2,
+2010-10-08,2010-10,Israel,Rest of World,C,ROW_2010-10.xlsx,0.0,61.0,0,
+2010-10-08,2010-10,Japan,Rest of World,C,ROW_2010-10.xlsx,210.0,0.0,1,
+2010-10-08,2010-10,Singapore,Rest of World,C,ROW_2010-10.xlsx,263.0,0.0,1,
+2010-10-08,2010-10,United Kingdom,UK,A,UK_2010-10.csv,1547.49,0.0,6,21
+2010-10-09,2010-10,EIRE,Europe,B,EU_2010-10.xlsx,65.2,0.0,1,3
+2010-10-09,2010-10,Germany,Europe,B,EU_2010-10.xlsx,19.36,0.0,1,2
+2010-10-09,2010-10,Singapore,Rest of World,C,ROW_2010-10.xlsx,159.0,0.0,1,
+2010-10-09,2010-10,United Kingdom,UK,A,UK_2010-10.csv,551.07,36.38,2,9
+2010-10-10,2010-10,EIRE,Europe,B,EU_2010-10.xlsx,95.7,0.0,1,3
+2010-10-10,2010-10,Netherlands,Europe,B,EU_2010-10.xlsx,249.05,0.0,1,3
+2010-10-10,2010-10,Switzerland,Europe,B,EU_2010-10.xlsx,347.88,0.0,1,5
+2010-10-10,2010-10,Singapore,Rest of World,C,ROW_2010-10.xlsx,156.0,0.0,1,
+2010-10-10,2010-10,USA,Rest of World,C,ROW_2010-10.xlsx,91.0,0.0,1,
+2010-10-10,2010-10,United Kingdom,UK,A,UK_2010-10.csv,664.31,0.0,2,6
+2010-10-11,2010-10,France,Europe,B,EU_2010-10.xlsx,80.46,0.0,1,2
+2010-10-11,2010-10,Netherlands,Europe,B,EU_2010-10.xlsx,443.69,0.0,1,5
+2010-10-11,2010-10,Switzerland,Europe,B,EU_2010-10.xlsx,237.93,0.0,1,5
+2010-10-11,2010-10,Australia,Rest of World,C,ROW_2010-10.xlsx,130.0,0.0,1,
+2010-10-11,2010-10,Japan,Rest of World,C,ROW_2010-10.xlsx,232.0,0.0,1,
+2010-10-11,2010-10,United Kingdom,UK,A,UK_2010-10.csv,506.22,0.0,4,12
+2010-10-12,2010-10,EIRE,Europe,B,EU_2010-10.xlsx,225.06,0.0,1,5
+2010-10-12,2010-10,Australia,Rest of World,C,ROW_2010-10.xlsx,622.0,0.0,3,
+2010-10-12,2010-10,Japan,Rest of World,C,ROW_2010-10.xlsx,256.0,0.0,1,
+2010-10-12,2010-10,Singapore,Rest of World,C,ROW_2010-10.xlsx,0.0,35.0,0,
+2010-10-12,2010-10,United Kingdom,UK,A,UK_2010-10.csv,611.83,0.0,3,10
+2010-10-13,2010-10,EIRE,Europe,B,EU_2010-10.xlsx,134.9,0.0,1,3
+2010-10-13,2010-10,Spain,Europe,B,EU_2010-10.xlsx,0.0,135.4,0,2
+2010-10-13,2010-10,Australia,Rest of World,C,ROW_2010-10.xlsx,0.0,154.0,0,
+2010-10-13,2010-10,Japan,Rest of World,C,ROW_2010-10.xlsx,344.0,0.0,1,
+2010-10-13,2010-10,United Kingdom,UK,A,UK_2010-10.csv,1051.31,0.0,3,12
+2010-10-14,2010-10,EIRE,Europe,B,EU_2010-10.xlsx,112.62,0.0,1,4
+2010-10-14,2010-10,Spain,Europe,B,EU_2010-10.xlsx,179.16,0.0,1,3
+2010-10-14,2010-10,Japan,Rest of World,C,ROW_2010-10.xlsx,0.0,144.0,0,
+2010-10-14,2010-10,United Kingdom,UK,A,UK_2010-10.csv,1057.4,0.0,4,15
+2010-10-15,2010-10,Spain,Europe,B,EU_2010-10.xlsx,512.71,0.0,1,5
+2010-10-15,2010-10,Singapore,Rest of World,C,ROW_2010-10.xlsx,262.0,0.0,1,
+2010-10-15,2010-10,United Kingdom,UK,A,UK_2010-10.csv,2122.42,0.0,9,31
+2010-10-16,2010-10,EIRE,Europe,B,EU_2010-10.xlsx,514.64,0.0,2,10
+2010-10-16,2010-10,Switzerland,Europe,B,EU_2010-10.xlsx,246.55,0.0,1,5
+2010-10-16,2010-10,Japan,Rest of World,C,ROW_2010-10.xlsx,261.0,0.0,1,
+2010-10-16,2010-10,USA,Rest of World,C,ROW_2010-10.xlsx,143.0,0.0,1,
+2010-10-16,2010-10,United Kingdom,UK,A,UK_2010-10.csv,2018.5,52.02,6,25
+2010-10-17,2010-10,EIRE,Europe,B,EU_2010-10.xlsx,265.55,0.0,1,5
+2010-10-17,2010-10,France,Europe,B,EU_2010-10.xlsx,614.32,0.0,1,5
+2010-10-17,2010-10,Germany,Europe,B,EU_2010-10.xlsx,317.39,0.0,1,5
+2010-10-17,2010-10,Netherlands,Europe,B,EU_2010-10.xlsx,143.46,0.0,1,2
+2010-10-17,2010-10,Switzerland,Europe,B,EU_2010-10.xlsx,163.89,0.0,1,2
+2010-10-17,2010-10,United Kingdom,UK,A,UK_2010-10.csv,2409.56,0.0,7,27
+2010-10-18,2010-10,EIRE,Europe,B,EU_2010-10.xlsx,367.85,0.0,1,5
+2010-10-18,2010-10,United Kingdom,UK,A,UK_2010-10.csv,666.35,0.0,4,17
+2010-10-19,2010-10,France,Europe,B,EU_2010-10.xlsx,151.54,0.0,1,3
+2010-10-19,2010-10,Germany,Europe,B,EU_2010-10.xlsx,125.64,0.0,1,4
+2010-10-19,2010-10,USA,Rest of World,C,ROW_2010-10.xlsx,662.0,64.0,2,
+2010-10-20,2010-10,France,Europe,B,EU_2010-10.xlsx,759.05,0.0,2,8
+2010-10-20,2010-10,Japan,Rest of World,C,ROW_2010-10.xlsx,405.0,0.0,2,
+2010-10-20,2010-10,United Kingdom,UK,A,UK_2010-10.csv,1519.77,0.0,7,21
+2010-10-21,2010-10,France,Europe,B,EU_2010-10.xlsx,0.0,38.57,0,2
+2010-10-21,2010-10,Germany,Europe,B,EU_2010-10.xlsx,320.5,0.0,2,7
+2010-10-21,2010-10,Israel,Rest of World,C,ROW_2010-10.xlsx,0.0,272.0,0,
+2010-10-21,2010-10,United Kingdom,UK,A,UK_2010-10.csv,1558.92,0.0,6,20
+2010-10-22,2010-10,France,Europe,B,EU_2010-10.xlsx,696.63,0.0,3,11
+2010-10-22,2010-10,Netherlands,Europe,B,EU_2010-10.xlsx,83.77,0.0,1,2
+2010-10-22,2010-10,Australia,Rest of World,C,ROW_2010-10.xlsx,290.0,0.0,1,
+2010-10-22,2010-10,United Kingdom,UK,A,UK_2010-10.csv,589.57,0.0,3,10
+2010-10-23,2010-10,EIRE,Europe,B,EU_2010-10.xlsx,151.15,0.0,1,4
+2010-10-23,2010-10,Netherlands,Europe,B,EU_2010-10.xlsx,181.23,0.0,1,3
+2010-10-23,2010-10,Australia,Rest of World,C,ROW_2010-10.xlsx,281.0,0.0,1,
+2010-10-23,2010-10,United Kingdom,UK,A,UK_2010-10.csv,1504.23,0.0,8,25
+2010-10-24,2010-10,France,Europe,B,EU_2010-10.xlsx,753.61,0.0,2,9
+2010-10-24,2010-10,Germany,Europe,B,EU_2010-10.xlsx,110.56,0.0,1,2
+2010-10-24,2010-10,Spain,Europe,B,EU_2010-10.xlsx,246.68,0.0,1,3
+2010-10-24,2010-10,Singapore,Rest of World,C,ROW_2010-10.xlsx,0.0,58.0,0,
+2010-10-24,2010-10,United Kingdom,UK,A,UK_2010-10.csv,730.29,0.0,4,12
+2010-10-25,2010-10,France,Europe,B,EU_2010-10.xlsx,270.31,0.0,1,5
+2010-10-25,2010-10,Germany,Europe,B,EU_2010-10.xlsx,630.36,0.0,1,4
+2010-10-25,2010-10,Australia,Rest of World,C,ROW_2010-10.xlsx,55.0,0.0,1,
+2010-10-25,2010-10,Israel,Rest of World,C,ROW_2010-10.xlsx,544.0,0.0,1,
+2010-10-25,2010-10,USA,Rest of World,C,ROW_2010-10.xlsx,142.0,0.0,1,
+2010-10-25,2010-10,United Kingdom,UK,A,UK_2010-10.csv,2158.69,0.0,7,27
+2010-10-26,2010-10,France,Europe,B,EU_2010-10.xlsx,184.9,0.0,1,4
+2010-10-26,2010-10,Australia,Rest of World,C,ROW_2010-10.xlsx,260.0,0.0,1,
+2010-10-26,2010-10,Singapore,Rest of World,C,ROW_2010-10.xlsx,624.0,0.0,2,
+2010-10-26,2010-10,United Kingdom,UK,A,UK_2010-10.csv,1692.51,0.0,7,26
+2010-10-27,2010-10,France,Europe,B,EU_2010-10.xlsx,104.89,0.0,1,5
+2010-10-27,2010-10,Germany,Europe,B,EU_2010-10.xlsx,84.42,0.0,1,2
+2010-10-27,2010-10,Australia,Rest of World,C,ROW_2010-10.xlsx,50.0,0.0,1,
+2010-10-27,2010-10,Japan,Rest of World,C,ROW_2010-10.xlsx,297.0,0.0,1,
+2010-10-27,2010-10,Singapore,Rest of World,C,ROW_2010-10.xlsx,383.0,0.0,2,
+2010-10-27,2010-10,United Kingdom,UK,A,UK_2010-10.csv,506.45,0.0,3,11
+2010-10-28,2010-10,Germany,Europe,B,EU_2010-10.xlsx,864.41,0.0,2,9
+2010-10-28,2010-10,Netherlands,Europe,B,EU_2010-10.xlsx,162.55,0.0,1,3
+2010-10-28,2010-10,Switzerland,Europe,B,EU_2010-10.xlsx,279.93,0.0,1,3
+2010-10-28,2010-10,Australia,Rest of World,C,ROW_2010-10.xlsx,129.0,0.0,1,
+2010-10-28,2010-10,Japan,Rest of World,C,ROW_2010-10.xlsx,257.0,0.0,1,
+2010-10-28,2010-10,United Kingdom,UK,A,UK_2010-10.csv,1192.04,0.0,5,17
+2010-10-29,2010-10,EIRE,Europe,B,EU_2010-10.xlsx,621.98,0.0,2,7
+2010-10-29,2010-10,France,Europe,B,EU_2010-10.xlsx,401.88,0.0,1,4
+2010-10-29,2010-10,Netherlands,Europe,B,EU_2010-10.xlsx,82.2,0.0,1,2
+2010-10-29,2010-10,Japan,Rest of World,C,ROW_2010-10.xlsx,619.0,0.0,1,
+2010-10-29,2010-10,USA,Rest of World,C,ROW_2010-10.xlsx,221.0,0.0,1,
+2010-10-29,2010-10,United Kingdom,UK,A,UK_2010-10.csv,1849.4,0.0,6,17
+2010-10-30,2010-10,Germany,Europe,B,EU_2010-10.xlsx,127.94,0.0,1,2
+2010-10-30,2010-10,United Kingdom,UK,A,UK_2010-10.csv,1063.3,0.0,4,14
+2010-10-31,2010-10,Germany,Europe,B,EU_2010-10.xlsx,84.06,0.0,1,2
+2010-10-31,2010-10,Netherlands,Europe,B,EU_2010-10.xlsx,59.31,0.0,1,3
+2010-10-31,2010-10,United Kingdom,UK,A,UK_2010-10.csv,518.37,192.7,2,8
+2010-11-01,2010-11,France,Europe,B,EU_2010-11.xlsx,494.04,0.0,1,4
+2010-11-01,2010-11,Germany,Europe,B,EU_2010-11.xlsx,107.82,0.0,1,2
+2010-11-01,2010-11,Netherlands,Europe,B,EU_2010-11.xlsx,99.34,0.0,1,2
+2010-11-01,2010-11,Australia,Rest of World,C,ROW_2010-11.xlsx,1546.0,81.0,2,
+2010-11-01,2010-11,USA,Rest of World,C,ROW_2010-11.xlsx,295.0,0.0,1,
+2010-11-01,2010-11,United Kingdom,UK,A,UK_2010-11.csv,404.08,0.0,2,7
+2010-11-02,2010-11,Belgium,Europe,B,EU_2010-11.xlsx,117.59,0.0,1,3
+2010-11-02,2010-11,Spain,Europe,B,EU_2010-11.xlsx,172.77,0.0,1,3
+2010-11-02,2010-11,Australia,Rest of World,C,ROW_2010-11.xlsx,157.0,0.0,1,
+2010-11-02,2010-11,United Kingdom,UK,A,UK_2010-11.csv,1605.05,0.0,4,16
+2010-11-03,2010-11,EIRE,Europe,B,EU_2010-11.xlsx,339.11,0.0,1,5
+2010-11-03,2010-11,France,Europe,B,EU_2010-11.xlsx,728.73,0.0,2,9
+2010-11-03,2010-11,Germany,Europe,B,EU_2010-11.xlsx,350.18,0.0,1,4
+2010-11-03,2010-11,Singapore,Rest of World,C,ROW_2010-11.xlsx,130.0,0.0,1,
+2010-11-03,2010-11,USA,Rest of World,C,ROW_2010-11.xlsx,0.0,49.0,0,
+2010-11-03,2010-11,United Kingdom,UK,A,UK_2010-11.csv,1563.33,0.0,7,20
+2010-11-04,2010-11,France,Europe,B,EU_2010-11.xlsx,371.89,0.0,1,5
+2010-11-04,2010-11,Germany,Europe,B,EU_2010-11.xlsx,851.8,0.0,3,12
+2010-11-04,2010-11,USA,Rest of World,C,ROW_2010-11.xlsx,448.0,0.0,1,
+2010-11-04,2010-11,United Kingdom,UK,A,UK_2010-11.csv,3509.49,57.45,10,41
+2010-11-05,2010-11,EIRE,Europe,B,EU_2010-11.xlsx,344.85,0.0,2,7
+2010-11-05,2010-11,France,Europe,B,EU_2010-11.xlsx,458.15,0.0,1,4
+2010-11-05,2010-11,Germany,Europe,B,EU_2010-11.xlsx,284.6,0.0,1,4
+2010-11-05,2010-11,Spain,Europe,B,EU_2010-11.xlsx,0.0,24.15,0,1
+2010-11-05,2010-11,Switzerland,Europe,B,EU_2010-11.xlsx,311.16,0.0,1,5
+2010-11-05,2010-11,Japan,Rest of World,C,ROW_2010-11.xlsx,260.0,0.0,1,
+2010-11-05,2010-11,Singapore,Rest of World,C,ROW_2010-11.xlsx,382.0,0.0,1,
+2010-11-05,2010-11,USA,Rest of World,C,ROW_2010-11.xlsx,667.0,0.0,1,
+2010-11-05,2010-11,United Kingdom,UK,A,UK_2010-11.csv,1464.93,334.95,6,20
+2010-11-06,2010-11,France,Europe,B,EU_2010-11.xlsx,252.57,0.0,1,3
+2010-11-06,2010-11,Switzerland,Europe,B,EU_2010-11.xlsx,288.93,0.0,1,4
+2010-11-06,2010-11,Australia,Rest of World,C,ROW_2010-11.xlsx,217.0,0.0,1,
+2010-11-06,2010-11,Japan,Rest of World,C,ROW_2010-11.xlsx,228.0,0.0,1,
+2010-11-06,2010-11,Singapore,Rest of World,C,ROW_2010-11.xlsx,98.0,0.0,1,
+2010-11-06,2010-11,USA,Rest of World,C,ROW_2010-11.xlsx,117.0,0.0,1,
+2010-11-06,2010-11,United Kingdom,UK,A,UK_2010-11.csv,907.78,0.0,4,15
+2010-11-07,2010-11,EIRE,Europe,B,EU_2010-11.xlsx,271.8,0.0,1,3
+2010-11-07,2010-11,United Kingdom,UK,A,UK_2010-11.csv,1063.58,297.36,3,17
+2010-11-08,2010-11,EIRE,Europe,B,EU_2010-11.xlsx,266.04,0.0,1,3
+2010-11-08,2010-11,Germany,Europe,B,EU_2010-11.xlsx,169.0,0.0,1,3
+2010-11-08,2010-11,Israel,Rest of World,C,ROW_2010-11.xlsx,130.0,0.0,1,
+2010-11-08,2010-11,Japan,Rest of World,C,ROW_2010-11.xlsx,237.0,0.0,1,
+2010-11-08,2010-11,United Kingdom,UK,A,UK_2010-11.csv,522.6,50.34,1,7
+2010-11-09,2010-11,France,Europe,B,EU_2010-11.xlsx,259.1,0.0,1,4
+2010-11-09,2010-11,Germany,Europe,B,EU_2010-11.xlsx,217.93,42.83,1,5
+2010-11-09,2010-11,Switzerland,Europe,B,EU_2010-11.xlsx,236.08,0.0,1,4
+2010-11-09,2010-11,Australia,Rest of World,C,ROW_2010-11.xlsx,1038.0,0.0,2,
+2010-11-09,2010-11,Israel,Rest of World,C,ROW_2010-11.xlsx,99.0,0.0,1,
+2010-11-09,2010-11,United Kingdom,UK,A,UK_2010-11.csv,941.62,0.0,3,11
+2010-11-10,2010-11,Belgium,Europe,B,EU_2010-11.xlsx,111.54,0.0,1,4
+2010-11-10,2010-11,EIRE,Europe,B,EU_2010-11.xlsx,168.37,0.0,1,3
+2010-11-10,2010-11,France,Europe,B,EU_2010-11.xlsx,157.56,0.0,2,7
+2010-11-10,2010-11,Australia,Rest of World,C,ROW_2010-11.xlsx,175.0,0.0,1,
+2010-11-10,2010-11,Japan,Rest of World,C,ROW_2010-11.xlsx,0.0,135.0,0,
+2010-11-10,2010-11,USA,Rest of World,C,ROW_2010-11.xlsx,313.0,0.0,1,
+2010-11-10,2010-11,United Kingdom,UK,A,UK_2010-11.csv,1237.78,0.0,5,17
+2010-11-11,2010-11,EIRE,Europe,B,EU_2010-11.xlsx,499.98,0.0,1,5
+2010-11-11,2010-11,France,Europe,B,EU_2010-11.xlsx,314.54,0.0,1,5
+2010-11-11,2010-11,Germany,Europe,B,EU_2010-11.xlsx,194.18,108.52,1,5
+2010-11-11,2010-11,Netherlands,Europe,B,EU_2010-11.xlsx,189.45,0.0,1,5
+2010-11-11,2010-11,Japan,Rest of World,C,ROW_2010-11.xlsx,768.0,0.0,1,
+2010-11-11,2010-11,United Kingdom,UK,A,UK_2010-11.csv,494.75,0.0,3,9
+2010-11-12,2010-11,United Kingdom,UK,A,UK_2010-11.csv,1442.85,0.0,5,18
+2010-11-13,2010-11,France,Europe,B,EU_2010-11.xlsx,120.52,0.0,1,2
+2010-11-13,2010-11,Germany,Europe,B,EU_2010-11.xlsx,592.24,0.0,2,10
+2010-11-13,2010-11,Australia,Rest of World,C,ROW_2010-11.xlsx,450.0,0.0,1,
+2010-11-13,2010-11,USA,Rest of World,C,ROW_2010-11.xlsx,0.0,248.0,0,
+2010-11-13,2010-11,United Kingdom,UK,A,UK_2010-11.csv,1185.76,74.88,4,17
+2010-11-14,2010-11,Belgium,Europe,B,EU_2010-11.xlsx,113.09,0.0,1,2
+2010-11-14,2010-11,France,Europe,B,EU_2010-11.xlsx,230.62,0.0,1,2
+2010-11-14,2010-11,Japan,Rest of World,C,ROW_2010-11.xlsx,67.0,0.0,1,
+2010-11-14,2010-11,USA,Rest of World,C,ROW_2010-11.xlsx,616.0,0.0,2,
+2010-11-14,2010-11,United Kingdom,UK,A,UK_2010-11.csv,555.69,186.81,3,11
+2010-11-15,2010-11,Germany,Europe,B,EU_2010-11.xlsx,125.25,0.0,1,2
+2010-11-15,2010-11,Netherlands,Europe,B,EU_2010-11.xlsx,329.38,0.0,1,4
+2010-11-15,2010-11,USA,Rest of World,C,ROW_2010-11.xlsx,914.0,90.0,2,
+2010-11-15,2010-11,United Kingdom,UK,A,UK_2010-11.csv,1235.92,0.0,3,12
+2010-11-16,2010-11,France,Europe,B,EU_2010-11.xlsx,0.0,98.82,0,1
+2010-11-16,2010-11,Switzerland,Europe,B,EU_2010-11.xlsx,103.81,0.0,1,2
+2010-11-16,2010-11,Australia,Rest of World,C,ROW_2010-11.xlsx,270.0,21.0,1,
+2010-11-16,2010-11,Japan,Rest of World,C,ROW_2010-11.xlsx,227.0,0.0,2,
+2010-11-16,2010-11,Singapore,Rest of World,C,ROW_2010-11.xlsx,319.0,0.0,1,
+2010-11-16,2010-11,USA,Rest of World,C,ROW_2010-11.xlsx,181.0,0.0,1,
+2010-11-16,2010-11,United Kingdom,UK,A,UK_2010-11.csv,211.81,277.71,2,13
+2010-11-17,2010-11,Germany,Europe,B,EU_2010-11.xlsx,219.2,0.0,1,2
+2010-11-17,2010-11,Australia,Rest of World,C,ROW_2010-11.xlsx,365.0,0.0,2,
+2010-11-17,2010-11,Japan,Rest of World,C,ROW_2010-11.xlsx,157.0,0.0,1,
+2010-11-17,2010-11,United Kingdom,UK,A,UK_2010-11.csv,400.29,0.0,3,11
+2010-11-18,2010-11,Spain,Europe,B,EU_2010-11.xlsx,474.13,0.0,1,5
+2010-11-18,2010-11,Australia,Rest of World,C,ROW_2010-11.xlsx,664.0,0.0,2,
+2010-11-18,2010-11,Japan,Rest of World,C,ROW_2010-11.xlsx,310.0,0.0,1,
+2010-11-18,2010-11,United Kingdom,UK,A,UK_2010-11.csv,356.03,0.0,3,10
+2010-11-19,2010-11,EIRE,Europe,B,EU_2010-11.xlsx,148.56,0.0,1,3
+2010-11-19,2010-11,France,Europe,B,EU_2010-11.xlsx,440.59,0.0,1,5
+2010-11-19,2010-11,Australia,Rest of World,C,ROW_2010-11.xlsx,395.0,0.0,2,
+2010-11-19,2010-11,USA,Rest of World,C,ROW_2010-11.xlsx,265.0,0.0,1,
+2010-11-19,2010-11,United Kingdom,UK,A,UK_2010-11.csv,245.48,0.0,2,8
+2010-11-20,2010-11,EIRE,Europe,B,EU_2010-11.xlsx,238.55,0.0,1,5
+2010-11-20,2010-11,Germany,Europe,B,EU_2010-11.xlsx,58.65,0.0,1,2
+2010-11-20,2010-11,Japan,Rest of World,C,ROW_2010-11.xlsx,216.0,0.0,1,
+2010-11-20,2010-11,United Kingdom,UK,A,UK_2010-11.csv,560.44,0.0,3,7
+2010-11-21,2010-11,France,Europe,B,EU_2010-11.xlsx,191.45,0.0,1,3
+2010-11-21,2010-11,Japan,Rest of World,C,ROW_2010-11.xlsx,204.0,0.0,1,
+2010-11-21,2010-11,USA,Rest of World,C,ROW_2010-11.xlsx,844.0,0.0,2,
+2010-11-21,2010-11,United Kingdom,UK,A,UK_2010-11.csv,1700.33,70.17,7,30
+2010-11-22,2010-11,Belgium,Europe,B,EU_2010-11.xlsx,308.86,0.0,1,5
+2010-11-22,2010-11,EIRE,Europe,B,EU_2010-11.xlsx,67.63,0.0,1,2
+2010-11-22,2010-11,Switzerland,Europe,B,EU_2010-11.xlsx,70.96,0.0,1,2
+2010-11-22,2010-11,Japan,Rest of World,C,ROW_2010-11.xlsx,240.0,0.0,2,
+2010-11-22,2010-11,United Kingdom,UK,A,UK_2010-11.csv,1254.0,0.0,4,18
+2010-11-23,2010-11,Belgium,Europe,B,EU_2010-11.xlsx,288.67,0.0,1,3
+2010-11-23,2010-11,EIRE,Europe,B,EU_2010-11.xlsx,602.62,0.0,1,5
+2010-11-23,2010-11,Germany,Europe,B,EU_2010-11.xlsx,145.38,0.0,1,3
+2010-11-23,2010-11,Japan,Rest of World,C,ROW_2010-11.xlsx,425.0,0.0,2,
+2010-11-23,2010-11,Singapore,Rest of World,C,ROW_2010-11.xlsx,150.0,0.0,1,
+2010-11-23,2010-11,United Kingdom,UK,A,UK_2010-11.csv,961.02,0.0,4,14
+2010-11-24,2010-11,France,Europe,B,EU_2010-11.xlsx,0.0,45.76,0,1
+2010-11-24,2010-11,Germany,Europe,B,EU_2010-11.xlsx,0.0,111.14,0,2
+2010-11-24,2010-11,United Kingdom,UK,A,UK_2010-11.csv,798.94,0.0,4,12
+2010-11-25,2010-11,EIRE,Europe,B,EU_2010-11.xlsx,287.65,0.0,1,4
+2010-11-25,2010-11,France,Europe,B,EU_2010-11.xlsx,48.02,0.0,1,2
+2010-11-25,2010-11,Spain,Europe,B,EU_2010-11.xlsx,596.45,0.0,1,5
+2010-11-25,2010-11,Australia,Rest of World,C,ROW_2010-11.xlsx,124.0,0.0,1,
+2010-11-25,2010-11,Israel,Rest of World,C,ROW_2010-11.xlsx,65.0,0.0,1,
+2010-11-25,2010-11,Japan,Rest of World,C,ROW_2010-11.xlsx,87.0,0.0,1,
+2010-11-25,2010-11,United Kingdom,UK,A,UK_2010-11.csv,1907.82,312.61,10,34
+2010-11-26,2010-11,France,Europe,B,EU_2010-11.xlsx,88.45,0.0,1,2
+2010-11-26,2010-11,Germany,Europe,B,EU_2010-11.xlsx,404.85,0.0,1,5
+2010-11-26,2010-11,Netherlands,Europe,B,EU_2010-11.xlsx,125.97,0.0,1,2
+2010-11-26,2010-11,Israel,Rest of World,C,ROW_2010-11.xlsx,178.0,0.0,1,
+2010-11-26,2010-11,United Kingdom,UK,A,UK_2010-11.csv,725.02,0.0,3,11
+2010-11-27,2010-11,France,Europe,B,EU_2010-11.xlsx,767.64,0.0,2,9
+2010-11-27,2010-11,Australia,Rest of World,C,ROW_2010-11.xlsx,606.0,0.0,1,
+2010-11-27,2010-11,United Kingdom,UK,A,UK_2010-11.csv,1076.49,384.36,5,16
+2010-11-28,2010-11,Belgium,Europe,B,EU_2010-11.xlsx,912.05,0.0,2,10
+2010-11-28,2010-11,EIRE,Europe,B,EU_2010-11.xlsx,143.66,0.0,1,3
+2010-11-28,2010-11,Australia,Rest of World,C,ROW_2010-11.xlsx,440.0,0.0,1,
+2010-11-28,2010-11,Singapore,Rest of World,C,ROW_2010-11.xlsx,273.0,0.0,1,
+2010-11-28,2010-11,United Kingdom,UK,A,UK_2010-11.csv,2249.7,110.7,7,27
+2010-11-29,2010-11,Australia,Rest of World,C,ROW_2010-11.xlsx,0.0,226.0,0,
+2010-11-29,2010-11,United Kingdom,UK,A,UK_2010-11.csv,135.87,212.0,1,5
+2010-11-30,2010-11,Spain,Europe,B,EU_2010-11.xlsx,168.87,0.0,1,4
+2010-11-30,2010-11,Switzerland,Europe,B,EU_2010-11.xlsx,334.33,0.0,2,5
+2010-11-30,2010-11,USA,Rest of World,C,ROW_2010-11.xlsx,919.0,0.0,1,
+2010-11-30,2010-11,United Kingdom,UK,A,UK_2010-11.csv,1362.42,0.0,4,14
+2010-12-01,2010-12,France,Europe,B,EU_2010-12.xlsx,263.44,0.0,1,2
+2010-12-01,2010-12,Germany,Europe,B,EU_2010-12.xlsx,127.83,0.0,1,4
+2010-12-01,2010-12,Netherlands,Europe,B,EU_2010-12.xlsx,833.86,0.0,2,9
+2010-12-01,2010-12,Australia,Rest of World,C,ROW_2010-12.xlsx,159.0,0.0,1,
+2010-12-01,2010-12,United Kingdom,UK,A,UK_2010-12.csv,1079.21,0.0,3,15
+2010-12-02,2010-12,France,Europe,B,EU_2010-12.xlsx,41.56,0.0,1,2
+2010-12-02,2010-12,Germany,Europe,B,EU_2010-12.xlsx,177.75,0.0,2,5
+2010-12-02,2010-12,Netherlands,Europe,B,EU_2010-12.xlsx,0.0,137.48,0,2
+2010-12-02,2010-12,Switzerland,Europe,B,EU_2010-12.xlsx,78.49,0.0,1,2
+2010-12-02,2010-12,Singapore,Rest of World,C,ROW_2010-12.xlsx,190.0,57.0,1,
+2010-12-02,2010-12,USA,Rest of World,C,ROW_2010-12.xlsx,128.0,0.0,1,
+2010-12-02,2010-12,United Kingdom,UK,A,UK_2010-12.csv,1972.95,0.0,7,28
+2010-12-03,2010-12,EIRE,Europe,B,EU_2010-12.xlsx,512.66,0.0,1,4
+2010-12-03,2010-12,Australia,Rest of World,C,ROW_2010-12.xlsx,171.0,0.0,1,
+2010-12-03,2010-12,Japan,Rest of World,C,ROW_2010-12.xlsx,530.0,0.0,1,
+2010-12-03,2010-12,United Kingdom,UK,A,UK_2010-12.csv,1434.79,0.0,4,16
+2010-12-04,2010-12,EIRE,Europe,B,EU_2010-12.xlsx,703.81,0.0,2,8
+2010-12-04,2010-12,France,Europe,B,EU_2010-12.xlsx,155.71,0.0,1,2
+2010-12-04,2010-12,Germany,Europe,B,EU_2010-12.xlsx,165.39,0.0,2,5
+2010-12-04,2010-12,Japan,Rest of World,C,ROW_2010-12.xlsx,87.0,0.0,1,
+2010-12-04,2010-12,United Kingdom,UK,A,UK_2010-12.csv,558.85,0.0,2,5
+2010-12-05,2010-12,France,Europe,B,EU_2010-12.xlsx,405.48,0.0,2,8
+2010-12-05,2010-12,Spain,Europe,B,EU_2010-12.xlsx,320.52,0.0,1,5
+2010-12-05,2010-12,Israel,Rest of World,C,ROW_2010-12.xlsx,920.0,0.0,2,
+2010-12-05,2010-12,USA,Rest of World,C,ROW_2010-12.xlsx,452.0,121.0,1,
+2010-12-05,2010-12,United Kingdom,UK,A,UK_2010-12.csv,1512.72,0.0,6,22
+2010-12-06,2010-12,EIRE,Europe,B,EU_2010-12.xlsx,183.88,0.0,1,4
+2010-12-06,2010-12,Germany,Europe,B,EU_2010-12.xlsx,732.02,0.0,3,9
+2010-12-06,2010-12,Switzerland,Europe,B,EU_2010-12.xlsx,528.73,0.0,1,5
+2010-12-06,2010-12,USA,Rest of World,C,ROW_2010-12.xlsx,308.0,0.0,1,
+2010-12-06,2010-12,United Kingdom,UK,A,UK_2010-12.csv,1230.01,0.0,3,13
+2010-12-07,2010-12,Netherlands,Europe,B,EU_2010-12.xlsx,363.6,0.0,2,6
+2010-12-07,2010-12,USA,Rest of World,C,ROW_2010-12.xlsx,622.0,0.0,2,
+2010-12-07,2010-12,United Kingdom,UK,A,UK_2010-12.csv,474.61,0.0,3,9
+2010-12-08,2010-12,France,Europe,B,EU_2010-12.xlsx,160.72,0.0,1,2
+2010-12-08,2010-12,Spain,Europe,B,EU_2010-12.xlsx,703.32,0.0,1,4
+2010-12-08,2010-12,Switzerland,Europe,B,EU_2010-12.xlsx,166.56,0.0,1,3
+2010-12-08,2010-12,Australia,Rest of World,C,ROW_2010-12.xlsx,324.0,0.0,1,
+2010-12-08,2010-12,Japan,Rest of World,C,ROW_2010-12.xlsx,1094.0,0.0,3,
+2010-12-08,2010-12,USA,Rest of World,C,ROW_2010-12.xlsx,72.0,0.0,1,
+2010-12-08,2010-12,United Kingdom,UK,A,UK_2010-12.csv,511.14,14.28,1,5
+2010-12-09,2010-12,France,Europe,B,EU_2010-12.xlsx,64.56,0.0,1,2
+2010-12-09,2010-12,Germany,Europe,B,EU_2010-12.xlsx,168.76,0.0,1,4
+2010-12-09,2010-12,Netherlands,Europe,B,EU_2010-12.xlsx,168.56,0.0,1,5
+2010-12-09,2010-12,USA,Rest of World,C,ROW_2010-12.xlsx,167.0,0.0,1,
+2010-12-09,2010-12,United Kingdom,UK,A,UK_2010-12.csv,1036.1,0.0,5,14
+2010-12-10,2010-12,France,Europe,B,EU_2010-12.xlsx,747.03,0.0,1,5
+2010-12-10,2010-12,Germany,Europe,B,EU_2010-12.xlsx,216.04,0.0,1,4
+2010-12-10,2010-12,Spain,Europe,B,EU_2010-12.xlsx,321.41,0.0,1,4
+2010-12-10,2010-12,Australia,Rest of World,C,ROW_2010-12.xlsx,135.0,0.0,1,
+2010-12-10,2010-12,Singapore,Rest of World,C,ROW_2010-12.xlsx,370.0,0.0,1,
+2010-12-10,2010-12,United Kingdom,UK,A,UK_2010-12.csv,1169.4,0.0,6,22
+2010-12-11,2010-12,France,Europe,B,EU_2010-12.xlsx,723.49,0.0,1,5
+2010-12-11,2010-12,Australia,Rest of World,C,ROW_2010-12.xlsx,89.0,0.0,1,
+2010-12-11,2010-12,United Kingdom,UK,A,UK_2010-12.csv,797.86,271.4,5,14
+2010-12-12,2010-12,Netherlands,Europe,B,EU_2010-12.xlsx,74.46,0.0,1,2
+2010-12-12,2010-12,Spain,Europe,B,EU_2010-12.xlsx,172.97,0.0,1,4
+2010-12-12,2010-12,Israel,Rest of World,C,ROW_2010-12.xlsx,65.0,0.0,1,
+2010-12-12,2010-12,Singapore,Rest of World,C,ROW_2010-12.xlsx,388.0,0.0,1,
+2010-12-12,2010-12,USA,Rest of World,C,ROW_2010-12.xlsx,211.0,0.0,2,
+2010-12-12,2010-12,United Kingdom,UK,A,UK_2010-12.csv,1377.06,3.54,6,23
+2010-12-13,2010-12,EIRE,Europe,B,EU_2010-12.xlsx,1384.92,106.12,2,11
+2010-12-13,2010-12,Germany,Europe,B,EU_2010-12.xlsx,506.14,0.0,2,7
+2010-12-13,2010-12,Japan,Rest of World,C,ROW_2010-12.xlsx,744.0,0.0,2,
+2010-12-13,2010-12,USA,Rest of World,C,ROW_2010-12.xlsx,85.0,0.0,1,
+2010-12-13,2010-12,United Kingdom,UK,A,UK_2010-12.csv,1016.86,0.0,4,11
+2010-12-14,2010-12,EIRE,Europe,B,EU_2010-12.xlsx,115.06,0.0,1,3
+2010-12-14,2010-12,France,Europe,B,EU_2010-12.xlsx,0.0,3.96,0,1
+2010-12-14,2010-12,Netherlands,Europe,B,EU_2010-12.xlsx,363.38,0.0,1,3
+2010-12-14,2010-12,Australia,Rest of World,C,ROW_2010-12.xlsx,89.0,0.0,1,
+2010-12-14,2010-12,United Kingdom,UK,A,UK_2010-12.csv,451.43,0.0,2,9
+2010-12-15,2010-12,Spain,Europe,B,EU_2010-12.xlsx,239.62,0.0,1,4
+2010-12-15,2010-12,Australia,Rest of World,C,ROW_2010-12.xlsx,379.0,0.0,1,
+2010-12-15,2010-12,USA,Rest of World,C,ROW_2010-12.xlsx,328.0,0.0,2,
+2010-12-15,2010-12,United Kingdom,UK,A,UK_2010-12.csv,490.37,0.0,3,7
+2010-12-16,2010-12,EIRE,Europe,B,EU_2010-12.xlsx,63.7,0.0,1,2
+2010-12-16,2010-12,France,Europe,B,EU_2010-12.xlsx,62.48,0.0,1,2
+2010-12-16,2010-12,Germany,Europe,B,EU_2010-12.xlsx,645.47,0.0,2,9
+2010-12-16,2010-12,Spain,Europe,B,EU_2010-12.xlsx,391.66,0.0,1,5
+2010-12-16,2010-12,Australia,Rest of World,C,ROW_2010-12.xlsx,299.0,78.0,1,
+2010-12-16,2010-12,United Kingdom,UK,A,UK_2010-12.csv,1009.21,0.0,3,13
+2010-12-17,2010-12,France,Europe,B,EU_2010-12.xlsx,581.66,0.0,1,5
+2010-12-17,2010-12,Netherlands,Europe,B,EU_2010-12.xlsx,229.3,0.0,1,4
+2010-12-17,2010-12,Spain,Europe,B,EU_2010-12.xlsx,121.07,0.0,1,3
+2010-12-17,2010-12,USA,Rest of World,C,ROW_2010-12.xlsx,535.0,0.0,1,
+2010-12-17,2010-12,United Kingdom,UK,A,UK_2010-12.csv,1439.94,0.0,3,11
+2010-12-18,2010-12,France,Europe,B,EU_2010-12.xlsx,132.39,0.0,1,3
+2010-12-18,2010-12,United Kingdom,UK,A,UK_2010-12.csv,555.44,0.0,3,10
+2010-12-19,2010-12,France,Europe,B,EU_2010-12.xlsx,0.0,9.15,0,1
+2010-12-19,2010-12,USA,Rest of World,C,ROW_2010-12.xlsx,119.0,0.0,1,
+2010-12-19,2010-12,United Kingdom,UK,A,UK_2010-12.csv,1129.45,0.0,4,16
+2010-12-20,2010-12,EIRE,Europe,B,EU_2010-12.xlsx,110.94,0.0,1,2
+2010-12-20,2010-12,France,Europe,B,EU_2010-12.xlsx,601.15,0.0,1,4
+2010-12-20,2010-12,Germany,Europe,B,EU_2010-12.xlsx,244.83,0.0,1,4
+2010-12-20,2010-12,Australia,Rest of World,C,ROW_2010-12.xlsx,648.0,0.0,2,
+2010-12-20,2010-12,USA,Rest of World,C,ROW_2010-12.xlsx,280.0,0.0,1,
+2010-12-20,2010-12,United Kingdom,UK,A,UK_2010-12.csv,1921.68,0.0,6,21
+2010-12-21,2010-12,EIRE,Europe,B,EU_2010-12.xlsx,136.07,0.0,1,3
+2010-12-21,2010-12,Germany,Europe,B,EU_2010-12.xlsx,79.89,0.0,1,2
+2010-12-21,2010-12,Switzerland,Europe,B,EU_2010-12.xlsx,165.72,0.0,1,3
+2010-12-21,2010-12,USA,Rest of World,C,ROW_2010-12.xlsx,527.0,0.0,1,
+2010-12-21,2010-12,United Kingdom,UK,A,UK_2010-12.csv,1392.48,0.0,5,21
+2010-12-22,2010-12,Netherlands,Europe,B,EU_2010-12.xlsx,53.98,0.0,1,2
+2010-12-22,2010-12,Australia,Rest of World,C,ROW_2010-12.xlsx,181.0,0.0,1,
+2010-12-22,2010-12,Israel,Rest of World,C,ROW_2010-12.xlsx,540.0,0.0,1,
+2010-12-22,2010-12,USA,Rest of World,C,ROW_2010-12.xlsx,280.0,0.0,2,
+2010-12-22,2010-12,United Kingdom,UK,A,UK_2010-12.csv,1342.4,0.0,5,19
+2010-12-23,2010-12,EIRE,Europe,B,EU_2010-12.xlsx,176.94,0.0,1,5
+2010-12-23,2010-12,Germany,Europe,B,EU_2010-12.xlsx,145.37,0.0,1,4
+2010-12-23,2010-12,Australia,Rest of World,C,ROW_2010-12.xlsx,362.0,0.0,1,
+2010-12-23,2010-12,United Kingdom,UK,A,UK_2010-12.csv,1373.21,0.0,5,14
+2010-12-24,2010-12,Germany,Europe,B,EU_2010-12.xlsx,281.05,0.0,1,4
+2010-12-24,2010-12,Spain,Europe,B,EU_2010-12.xlsx,582.17,0.0,1,5
+2010-12-24,2010-12,United Kingdom,UK,A,UK_2010-12.csv,2695.22,0.0,8,31
+2010-12-25,2010-12,Germany,Europe,B,EU_2010-12.xlsx,184.15,0.0,1,3
+2010-12-25,2010-12,Spain,Europe,B,EU_2010-12.xlsx,369.32,0.0,1,5
+2010-12-25,2010-12,Australia,Rest of World,C,ROW_2010-12.xlsx,282.0,0.0,1,
+2010-12-25,2010-12,United Kingdom,UK,A,UK_2010-12.csv,1457.37,167.7,6,19
+2010-12-26,2010-12,EIRE,Europe,B,EU_2010-12.xlsx,685.81,0.0,2,7
+2010-12-26,2010-12,Spain,Europe,B,EU_2010-12.xlsx,98.21,0.0,1,2
+2010-12-26,2010-12,Switzerland,Europe,B,EU_2010-12.xlsx,512.55,0.0,1,4
+2010-12-26,2010-12,Israel,Rest of World,C,ROW_2010-12.xlsx,383.0,0.0,1,
+2010-12-26,2010-12,United Kingdom,UK,A,UK_2010-12.csv,1500.4,35.2,4,16
+2010-12-27,2010-12,Netherlands,Europe,B,EU_2010-12.xlsx,166.21,0.0,1,3
+2010-12-27,2010-12,Spain,Europe,B,EU_2010-12.xlsx,195.97,0.0,2,6
+2010-12-27,2010-12,Australia,Rest of World,C,ROW_2010-12.xlsx,243.0,0.0,2,
+2010-12-27,2010-12,USA,Rest of World,C,ROW_2010-12.xlsx,715.0,0.0,1,
+2010-12-27,2010-12,United Kingdom,UK,A,UK_2010-12.csv,2599.19,187.14,9,37
+2010-12-28,2010-12,EIRE,Europe,B,EU_2010-12.xlsx,350.19,0.0,1,4
+2010-12-28,2010-12,France,Europe,B,EU_2010-12.xlsx,134.54,0.0,1,2
+2010-12-28,2010-12,Germany,Europe,B,EU_2010-12.xlsx,80.09,0.0,1,2
+2010-12-28,2010-12,Netherlands,Europe,B,EU_2010-12.xlsx,166.2,0.0,1,4
+2010-12-28,2010-12,Australia,Rest of World,C,ROW_2010-12.xlsx,0.0,23.0,0,
+2010-12-28,2010-12,United Kingdom,UK,A,UK_2010-12.csv,424.48,0.0,2,5
+2010-12-29,2010-12,Belgium,Europe,B,EU_2010-12.xlsx,210.84,0.0,1,2
+2010-12-29,2010-12,EIRE,Europe,B,EU_2010-12.xlsx,92.06,0.0,1,2
+2010-12-29,2010-12,France,Europe,B,EU_2010-12.xlsx,920.4,0.0,2,9
+2010-12-29,2010-12,Germany,Europe,B,EU_2010-12.xlsx,338.13,0.0,1,5
+2010-12-29,2010-12,Spain,Europe,B,EU_2010-12.xlsx,188.11,0.0,1,4
+2010-12-29,2010-12,Switzerland,Europe,B,EU_2010-12.xlsx,45.6,0.0,1,2
+2010-12-29,2010-12,United Kingdom,UK,A,UK_2010-12.csv,1587.8,257.5,5,19
+2010-12-30,2010-12,EIRE,Europe,B,EU_2010-12.xlsx,112.32,0.0,1,2
+2010-12-30,2010-12,United Kingdom,UK,A,UK_2010-12.csv,929.12,77.26,3,11
+2010-12-31,2010-12,EIRE,Europe,B,EU_2010-12.xlsx,447.86,0.0,1,5
+2010-12-31,2010-12,Netherlands,Europe,B,EU_2010-12.xlsx,0.0,323.24,0,2
+2010-12-31,2010-12,Japan,Rest of World,C,ROW_2010-12.xlsx,226.0,0.0,2,
+2010-12-31,2010-12,USA,Rest of World,C,ROW_2010-12.xlsx,144.0,0.0,1,
+2010-12-31,2010-12,United Kingdom,UK,A,UK_2010-12.csv,812.45,0.0,5,18

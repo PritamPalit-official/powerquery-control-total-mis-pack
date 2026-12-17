@@ -1,0 +1,18 @@
+[project]
+name = "powerquery-control-total-mis-pack"
+version = "1.0.0"
+description = "Control-Total MIS Excel & Power Query Pack with multi-layout ingestion, automated control-total reconciliation gate, Streamlit audit UI, and Tableau Public cockpit."
+readme = "README.md"
+requires-python = ">=3.10"
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+ignore = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
